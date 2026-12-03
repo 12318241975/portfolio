@@ -12,7 +12,7 @@
   font-weight: 100 900;
   font-stretch: 62% 125%;
   font-display: swap;
-  src: url("../assets/fonts/archivo-latin.woff2") format("woff2");
+  src: url("../assets/fonts/archivo-latin.woff2?v=2") format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
@@ -21,7 +21,7 @@
   font-weight: 100 900;
   font-stretch: 62% 125%;
   font-display: swap;
-  src: url("../assets/fonts/archivo-latin-ext.woff2") format("woff2");
+  src: url("../assets/fonts/archivo-latin-ext.woff2?v=2") format("woff2");
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
@@ -511,7 +511,7 @@ a {
   grid-template-columns: 1fr;
 }
 @media (min-width: 52rem) { .contact { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: end; } }
-.contact__big { font: 750 var(--step-4)/1.05 var(--font-display); letter-spacing: -0.03em; }
+.contact__big { font: 750 var(--step-4)/1.05 var(--font-display); font-stretch: 118%; letter-spacing: -0.03em; }
 .contact__list { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--ink); }
 .contact__list li { display: grid; grid-template-columns: 7rem 1fr; gap: var(--s2); padding: var(--s1) 0; border-bottom: var(--hair); font-family: var(--font-display); }
 .contact__list a { font-weight: 600; word-break: break-word; }
@@ -708,7 +708,7 @@ a {
 /* reflection */
 .refl-grid { display: grid; gap: var(--s5); }
 .refl { display: grid; gap: var(--s1) var(--s4); grid-template-columns: 1fr; }
-@media (min-width: 52rem) { .refl { grid-template-columns: 14rem minmax(0, 1fr); } }
+@media (min-width: 52rem) { .refl { grid-template-columns: 17rem minmax(0, 1fr); } }
 .refl h2 { font-size: var(--step-3); }
 .refl__q { color: var(--steel); font-family: var(--font-display); font-size: var(--step--1); margin-top: var(--s0); }
 
