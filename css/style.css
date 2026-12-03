@@ -774,5 +774,62 @@ a {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
 .hobby-grid--small { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: var(--s3) var(--s2); }
 @media (min-width: 64rem) { .hobby-grid--small { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.hobby__img .todo, .hobby__img img { display: grid; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.hobby__img img { display: block; border: 1px solid var(--rule-strong); }
+
+/* hobby tiles: numbered, name above photo; each opens a full-screen spread of photos */
+.hobbies .htile { all: unset; box-sizing: border-box; display: grid; gap: var(--s1); width: 100%; cursor: pointer; }
+.hobbies .htile:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.hobbies .htile__img { display: block; position: relative; overflow: hidden; }
+.hobbies .htile__img .todo { display: grid; aspect-ratio: 4 / 3; transition: border-color 160ms ease, background-color 160ms ease; }
+.hobbies .htile:hover .todo { border-color: var(--ink); background-color: var(--sheet); }
+.hobbies .htile__label { font-family: var(--font-display); font-weight: 650; font-size: 1rem; color: var(--ink); }
+.hobbies .htile { grid-template-columns: auto 1fr; grid-template-areas: "no label" "img img"; align-items: baseline; column-gap: var(--s1); }
+.hobbies .htile__no { grid-area: no; font: 700 var(--step--1)/1 var(--font-display); color: var(--blue); font-variant-numeric: tabular-nums; }
+.hobbies .htile__label { grid-area: label; padding-bottom: var(--s0); border-bottom: var(--hair); }
+.hobbies .htile__img { grid-area: img; }
+.hobbies .htile:hover .htile__label { border-bottom-color: var(--ink); }
+
+.htile__img img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--rule-strong); }
+
+/* hobby photo spread: a full-screen popover; photos fly out from the clicked tile (js/main.js sets --dx/--dy) */
+.hobbies .hpop { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0;
+  padding: clamp(1rem, 4vw, 3rem); border: 0; background: transparent; color: var(--sheet); overflow: auto;
+  opacity: 0; transition: opacity 240ms var(--ease-out), overlay 240ms allow-discrete, display 240ms allow-discrete; }
+.hobbies .hpop:popover-open { display: grid; grid-template-rows: auto 1fr auto; gap: var(--s3); opacity: 1; }
+@starting-style { .hobbies .hpop:popover-open { opacity: 0; } }
+.hobbies .hpop::backdrop { background: rgba(10, 14, 19, 0.95); transition: opacity 240ms var(--ease-out), overlay 240ms allow-discrete, display 240ms allow-discrete; opacity: 0; }
+.hobbies .hpop:popover-open::backdrop { opacity: 1; }
+@starting-style { .hobbies .hpop:popover-open::backdrop { opacity: 0; } }
+.hobbies .hpop__bar { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); width: min(100%, 90rem); margin-inline: auto; }
+.hobbies .hpop__bar h4 { margin: 0; color: var(--sheet); font: 750 var(--step-3)/1.1 var(--font-display); font-stretch: 118%; }
+.hobbies .hpop__close { font: 650 0.9375rem var(--font-display); color: var(--sheet); background: none; border: 1px solid rgba(244, 246, 248, 0.45); padding: 0.5rem 1rem; cursor: pointer; }
+.hobbies .hpop__close:hover { border-color: var(--sheet); }
+.hobbies .hpop__close:focus-visible { outline: 2px solid var(--sheet); outline-offset: 2px; }
+.hobbies .hpop__gallery { display: grid; grid-template-columns: 1fr 1.5fr 1fr; align-items: center; align-self: center;
+  gap: clamp(1rem, 3vw, 2.5rem); width: min(100%, 90rem); margin-inline: auto; }
+.hobbies .hpop__gallery > :nth-child(1) { order: 2; }
+.hobbies .hpop__gallery > :nth-child(2) { order: 1; translate: 0 -5vh; }
+.hobbies .hpop__gallery > :nth-child(3) { order: 3; translate: 0 5vh; }
+.hobbies .hpop__gallery > * { display: block; }
+.hobbies .hpop__gallery .todo { display: grid; aspect-ratio: 4 / 3; background-color: var(--sheet); }
+.hobbies .hpop__gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, 0.45); }
+.hobbies .hpop__text { margin: 0 auto; max-width: 52ch; text-align: center; font-size: var(--step-1); line-height: 1.5; color: var(--sheet); }
+
+.js-spread .hobbies .hpop__gallery > * { opacity: 0; }
+.js-spread .hobbies .hpop.is-spread .hpop__gallery > * { animation: hobby-spread 560ms var(--ease-out) both; }
+.js-spread .hobbies .hpop.is-spread .hpop__gallery > :nth-child(2) { animation-delay: 60ms; }
+.js-spread .hobbies .hpop.is-spread .hpop__gallery > :nth-child(3) { animation-delay: 110ms; }
+.js-spread .hobbies .hpop .hpop__bar, .js-spread .hobbies .hpop .hpop__text { opacity: 0; }
+.js-spread .hobbies .hpop.is-spread .hpop__bar, .js-spread .hobbies .hpop.is-spread .hpop__text { animation: hobby-fade 300ms var(--ease-out) 220ms both; }
+@keyframes hobby-spread {
+  from { opacity: 0; transform: translate(var(--dx, 0px), var(--dy, 0px)) scale(0.2); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes hobby-fade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .js-spread .hobbies .hpop.is-spread .hpop__gallery > * { animation: hobby-fade 200ms ease both; }
+  .hobbies .hpop, .hobbies .hpop::backdrop { transition: none; }
+}
+@media (max-width: 48rem) {
+  .hobbies .hpop__gallery { grid-template-columns: 1fr; align-self: start; max-width: 32rem; }
+  .hobbies .hpop__gallery > * { order: 0 !important; translate: none !important; }
+}

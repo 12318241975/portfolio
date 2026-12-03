@@ -110,3 +110,32 @@
     table.addEventListener("focusout", function (e) { if (!table.contains(e.relatedTarget)) set(null); });
   });
 })();
+
+// Hobby photo spread: photos fly out from the tile that opened them.
+(() => {
+  const pops = document.querySelectorAll(".hpop");
+  if (!pops.length) return;
+  document.documentElement.classList.add("js-spread");
+  let origin = null;
+  document.addEventListener("click", (e) => {
+    const tile = e.target.closest(".htile");
+    if (tile) origin = tile.getBoundingClientRect();
+  });
+  pops.forEach((pop) => {
+    // the spread fills the screen, so a click on empty space (not a photo or button) closes it
+    pop.addEventListener("click", (e) => {
+      if (e.target === pop || e.target.classList.contains("hpop__gallery") || e.target.classList.contains("hpop__bar")) pop.hidePopover();
+    });
+    pop.addEventListener("toggle", (e) => {
+      if (e.newState !== "open") { pop.classList.remove("is-spread"); return; }
+      const ox = origin ? origin.left + origin.width / 2 : innerWidth / 2;
+      const oy = origin ? origin.top + origin.height / 2 : innerHeight / 2;
+      pop.querySelectorAll(".hpop__gallery > *").forEach((el) => {
+        const r = el.getBoundingClientRect();
+        el.style.setProperty("--dx", `${ox - (r.left + r.width / 2)}px`);
+        el.style.setProperty("--dy", `${oy - (r.top + r.height / 2)}px`);
+      });
+      pop.classList.add("is-spread");
+    });
+  });
+})();

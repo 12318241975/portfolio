@@ -7,7 +7,7 @@
   <meta name="description" content="Kai Toor, first-year Engineering student at UBC Okanagan. Hands-on builder heading for mechanical or aerospace engineering.">
   <meta name="theme-color" content="#e8ecf0">
   <link rel="preload" href="assets/fonts/archivo-latin.woff2?v=2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=5">
   <script>
     /* Plot the landing drawing on load (skipped for reduced motion). */
     if (!/static/.test(location.search) && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("plot-ready");
@@ -99,7 +99,7 @@
         </div>
         <div class="tb-row tb-reveal">
           <span class="label">Program</span>
-          <span class="tb-value">Engineering, first year, UBC Okanagan</span>
+          <span class="tb-value">First-year engineering, UBC Okanagan</span>
         </div>
         <div class="tb-row tb-reveal">
           <span class="label">Heading for</span>
@@ -142,7 +142,7 @@
                 <span class="note__no" aria-hidden="true">1</span>
                 <div>
                   <h3>Why engineering</h3>
-                  <p>I like work that ends in something physical. It really started when I was 13 and a friend and I tried to build an RC plane. Getting something we made to actually fly hooked me, and I've kept building ever since: more RC aircraft, and electronics projects around the ESP32.</p>
+                  <p>I enjoy work that ends in something physical. It started when I was 13 and tried to build an RC plane with a friend. It only flew around 10 meters, but getting something we built in the air hooked me, and I've kept working on projects since.</p>
                   <p>My grandpa has been my biggest encouragement. Whenever I visited, we'd be fixing or building something together: stairs, sheds, and the car I ended up driving. Engineering is the formal version of what I've always done with him.</p>
                 </div>
               </li>
@@ -183,78 +183,155 @@
         </div>
 
         <!-- HOBBIES: copy a <li> card to add a hobby -->
-        <div class="hobbies" id="hobbies">
-          <div class="hobbies__head">
-            <h3>Hobbies</h3>
-            <p>Engineering isn't everything. I make time for things outside it, and getting outdoors and going new places is how I keep my life in balance.</p>
+          <div class="hobbies" id="hobbies">
+            <div class="hobbies__head">
+              <h3>Hobbies</h3>
+              <p>Engineering isn't everything. I make time for things outside it, and getting outdoors and going new places is how I keep my life in balance.</p>
+            </div>
+            <div class="hobby-group">
+              <span class="label hobby-group__label">Outdoors</span>
+              <ul class="hobby-grid">
+                <li>
+                  <button type="button" class="htile" popovertarget="hobby-skiing" aria-haspopup="dialog">
+                    <span class="htile__no">01</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__label">Skiing</span>
+                  </button>
+                  <div popover id="hobby-skiing" class="hpop" role="dialog" aria-labelledby="hobby-skiing-t">
+                    <div class="hpop__bar">
+                      <h4 id="hobby-skiing-t">Skiing</h4>
+                      <button type="button" class="hpop__close" popovertarget="hobby-skiing" popovertargetaction="hide">Close</button>
+                    </div>
+                    <!-- TODO: photos for Skiing. Save as assets/img/hobby-skiing-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
+                    <div class="hpop__gallery">
+                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    </div>
+                    <p class="hpop__text">Time on the slopes in winter.</p>
+                  </div>
+                </li>
+                <li>
+                  <button type="button" class="htile" popovertarget="hobby-hiking" aria-haspopup="dialog">
+                    <span class="htile__no">02</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__label">Hiking</span>
+                  </button>
+                  <div popover id="hobby-hiking" class="hpop" role="dialog" aria-labelledby="hobby-hiking-t">
+                    <div class="hpop__bar">
+                      <h4 id="hobby-hiking-t">Hiking</h4>
+                      <button type="button" class="hpop__close" popovertarget="hobby-hiking" popovertargetaction="hide">Close</button>
+                    </div>
+                    <!-- TODO: photos for Hiking. Save as assets/img/hobby-hiking-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
+                    <div class="hpop__gallery">
+                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    </div>
+                    <p class="hpop__text">Trails, views and getting somewhere new on foot.</p>
+                  </div>
+                </li>
+                <li>
+                  <button type="button" class="htile" popovertarget="hobby-photography" aria-haspopup="dialog">
+                    <span class="htile__no">03</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__label">Photography</span>
+                  </button>
+                  <div popover id="hobby-photography" class="hpop" role="dialog" aria-labelledby="hobby-photography-t">
+                    <div class="hpop__bar">
+                      <h4 id="hobby-photography-t">Photography</h4>
+                      <button type="button" class="hpop__close" popovertarget="hobby-photography" popovertargetaction="hide">Close</button>
+                    </div>
+                    <!-- TODO: photos for Photography. Save as assets/img/hobby-photography-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
+                    <div class="hpop__gallery">
+                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    </div>
+                    <p class="hpop__text">Taking a camera along to the places I go.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="hobby-group">
+              <span class="label hobby-group__label">Off the clock</span>
+              <ul class="hobby-grid hobby-grid--small">
+                <li>
+                  <button type="button" class="htile" popovertarget="hobby-basketball" aria-haspopup="dialog">
+                    <span class="htile__no">04</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__label">Basketball</span>
+                  </button>
+                  <div popover id="hobby-basketball" class="hpop" role="dialog" aria-labelledby="hobby-basketball-t">
+                    <div class="hpop__bar">
+                      <h4 id="hobby-basketball-t">Basketball</h4>
+                      <button type="button" class="hpop__close" popovertarget="hobby-basketball" popovertargetaction="hide">Close</button>
+                    </div>
+                    <!-- TODO: photos for Basketball. Save as assets/img/hobby-basketball-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
+                    <div class="hpop__gallery">
+                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    </div>
+                    <p class="hpop__text">A team sport, and a good way to switch off.</p>
+                  </div>
+                </li>
+                <li>
+                  <button type="button" class="htile" popovertarget="hobby-cars" aria-haspopup="dialog">
+                    <span class="htile__no">05</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__label">Working on cars</span>
+                  </button>
+                  <div popover id="hobby-cars" class="hpop" role="dialog" aria-labelledby="hobby-cars-t">
+                    <div class="hpop__bar">
+                      <h4 id="hobby-cars-t">Working on cars</h4>
+                      <button type="button" class="hpop__close" popovertarget="hobby-cars" popovertargetaction="hide">Close</button>
+                    </div>
+                    <!-- TODO: photos for Working on cars. Save as assets/img/hobby-cars-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
+                    <div class="hpop__gallery">
+                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    </div>
+                    <p class="hpop__text">Diagnosing and fixing real machines, first with my grandpa, later with a friend.</p>
+                  </div>
+                </li>
+                <li>
+                  <button type="button" class="htile" popovertarget="hobby-blender" aria-haspopup="dialog">
+                    <span class="htile__no">06</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__label">Blender animation</span>
+                  </button>
+                  <div popover id="hobby-blender" class="hpop" role="dialog" aria-labelledby="hobby-blender-t">
+                    <div class="hpop__bar">
+                      <h4 id="hobby-blender-t">Blender animation</h4>
+                      <button type="button" class="hpop__close" popovertarget="hobby-blender" popovertargetaction="hide">Close</button>
+                    </div>
+                    <!-- TODO: photos for Blender animation. Save as assets/img/hobby-blender-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
+                    <div class="hpop__gallery">
+                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    </div>
+                    <p class="hpop__text">Modelling and rendering: the same skills behind the Seepwell visuals.</p>
+                  </div>
+                </li>
+                <li>
+                  <button type="button" class="htile" popovertarget="hobby-gamedev" aria-haspopup="dialog">
+                    <span class="htile__no">07</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__label">Game dev</span>
+                  </button>
+                  <div popover id="hobby-gamedev" class="hpop" role="dialog" aria-labelledby="hobby-gamedev-t">
+                    <div class="hpop__bar">
+                      <h4 id="hobby-gamedev-t">Game dev</h4>
+                      <button type="button" class="hpop__close" popovertarget="hobby-gamedev" popovertargetaction="hide">Close</button>
+                    </div>
+                    <!-- TODO: photos for Game dev. Save as assets/img/hobby-gamedev-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
+                    <div class="hpop__gallery">
+                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    </div>
+                    <p class="hpop__text">Making games, where code and design meet.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
           </div>
-          <div class="hobby-group">
-            <span class="label hobby-group__label">Outdoors</span>
-            <ul class="hobby-grid">
-              <li>
-                <figure class="fig hobby">
-                  <!-- TODO: photo. Save as assets/img/hobby-skiing.webp (4:3) and replace the .todo div with
-                       <img src="assets/img/hobby-skiing.webp" alt="..." width="1200" height="900" loading="lazy"> -->
-                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
-                  <figcaption><b>Skiing.</b> Time on the slopes in winter.</figcaption>
-                </figure>
-              </li>
-              <li>
-                <figure class="fig hobby">
-                  <!-- TODO: photo. Save as assets/img/hobby-hiking.webp (4:3) and replace the .todo div with
-                       <img src="assets/img/hobby-hiking.webp" alt="..." width="1200" height="900" loading="lazy"> -->
-                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
-                  <figcaption><b>Hiking.</b> Trails, views and getting somewhere new on foot.</figcaption>
-                </figure>
-              </li>
-              <li>
-                <figure class="fig hobby">
-                  <!-- TODO: photo. Save as assets/img/hobby-photography.webp (4:3) and replace the .todo div with
-                       <img src="assets/img/hobby-photography.webp" alt="..." width="1200" height="900" loading="lazy"> -->
-                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
-                  <figcaption><b>Photography.</b> Taking a camera along to the places I go.</figcaption>
-                </figure>
-              </li>
-            </ul>
-          </div>
-          <div class="hobby-group">
-            <span class="label hobby-group__label">Off the clock</span>
-            <ul class="hobby-grid hobby-grid--small">
-              <li>
-                <figure class="fig hobby">
-                  <!-- TODO: photo. Save as assets/img/hobby-basketball.webp (4:3) and replace the .todo div with
-                       <img src="assets/img/hobby-basketball.webp" alt="..." width="1200" height="900" loading="lazy"> -->
-                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
-                  <figcaption><b>Basketball.</b> A team sport, and a good way to switch off.</figcaption>
-                </figure>
-              </li>
-              <li>
-                <figure class="fig hobby">
-                  <!-- TODO: photo. Save as assets/img/hobby-cars.webp (4:3) and replace the .todo div with
-                       <img src="assets/img/hobby-cars.webp" alt="..." width="1200" height="900" loading="lazy"> -->
-                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
-                  <figcaption><b>Working on cars.</b> Diagnosing and fixing real machines, first with my grandpa, later with a friend.</figcaption>
-                </figure>
-              </li>
-              <li>
-                <figure class="fig hobby">
-                  <!-- TODO: photo. Save as assets/img/hobby-blender.webp (4:3) and replace the .todo div with
-                       <img src="assets/img/hobby-blender.webp" alt="..." width="1200" height="900" loading="lazy"> -->
-                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
-                  <figcaption><b>Blender animation.</b> Modelling and rendering: the same skills behind the Seepwell visuals.</figcaption>
-                </figure>
-              </li>
-              <li>
-                <figure class="fig hobby">
-                  <!-- TODO: photo. Save as assets/img/hobby-gamedev.webp (4:3) and replace the .todo div with
-                       <img src="assets/img/hobby-gamedev.webp" alt="..." width="1200" height="900" loading="lazy"> -->
-                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
-                  <figcaption><b>Game dev.</b> Making games, where code and design meet.</figcaption>
-                </figure>
-              </li>
-            </ul>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -263,7 +340,6 @@
       <div class="wrap">
         <div class="section__head">
           <h2 id="projects-title">Projects</h2>
-          <p>Each project has its own page: the problem, how the design changed, and what I did.</p>
         </div>
 
         <div class="register">
@@ -314,6 +390,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=3" defer></script>
 </body>
 </html>
