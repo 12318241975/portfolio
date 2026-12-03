@@ -724,3 +724,19 @@ a {
 /* stacked figure blocks (full-width diagrams) */
 .stack { display: grid; gap: var(--s4); grid-template-columns: minmax(0, 1fr); }
 .fig img.crop43 { aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 60%; }
+
+/* risk matrix: abbreviate severity headings where five full words cannot fit */
+.risk__short { display: none; }
+@media (max-width: 34rem) {
+  .risk__long { display: none; }
+  .risk__short { display: inline; }
+}
+
+/* footer title block: 2 x 2 on phones instead of a single column with stray right rules */
+@media (max-width: 40rem) {
+  .site-footer__inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .site-footer__inner > div { border-right: 0; padding-right: var(--s2); }
+  .site-footer__inner > div:nth-child(odd) { border-right: var(--hair); }
+  .site-footer__inner > div:nth-child(even) { padding-left: var(--s2); }
+  .site-footer__inner > div:nth-child(-n+2) { border-bottom: var(--hair); }
+}
