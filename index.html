@@ -7,7 +7,7 @@
   <meta name="description" content="Kai Toor, first-year Engineering student at UBC Okanagan. Hands-on builder heading for mechanical or aerospace engineering.">
   <meta name="theme-color" content="#e8ecf0">
   <link rel="preload" href="assets/fonts/archivo-latin.woff2?v=2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=8">
   <script>
     /* Plot the landing drawing on load (skipped for reduced motion). */
     if (!/static/.test(location.search) && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("plot-ready");
@@ -160,33 +160,33 @@
                   <p>I'm leaning toward mechanical or aerospace engineering. I want to end up working on aircraft, drones or cars: machines I've been taking apart and building for as long as I can remember.</p>
                 </div>
               </li>
-              <li class="note">
-                <span class="note__no" aria-hidden="true">4</span>
-                <div>
-                  <h3>Skills</h3>
-                  <table class="spec">
-                    <caption class="visually-hidden">Kai's skills by area</caption>
-                    <thead><tr><th scope="col">Area</th><th scope="col">Tools and experience</th></tr></thead>
-                    <tbody>
-                      <tr><th scope="row">CAD</th><td>Onshape (main tool), Fusion; learning Siemens NX</td></tr>
-                      <tr><th scope="row">Fabrication</th><td>3D printing, soldering, hands-on mechanical repair</td></tr>
-                      <tr><th scope="row">Electronics</th><td>Prototyping with the ESP32</td></tr>
-                      <tr><th scope="row">Programming</th><td>C++, C#</td></tr>
-                      <tr><th scope="row">Visualisation</th><td>Blender renders and animation</td></tr>
-                      <tr><th scope="row">Working with people</th><td>Communication, teamwork, leadership. Basadur profile: Generator (I bring the early ideas).</td></tr>
-                    </tbody>
-                  </table>
-                </div>
-              </li>
+                <li class="note">
+                  <span class="note__no" aria-hidden="true">4</span>
+                  <div>
+                    <h3>Skills</h3>
+                    <table class="spec">
+                      <caption class="visually-hidden">Kai's skills by area</caption>
+                      <thead><tr><th scope="col">Area</th><th scope="col">Tools and experience</th></tr></thead>
+                      <tbody>
+                        <tr><th scope="row">CAD</th><td>Onshape (main tool), Fusion; learning Siemens NX</td></tr>
+                        <tr><th scope="row">Fabrication</th><td>3D printing, soldering, hands-on mechanical repair</td></tr>
+                        <tr><th scope="row">Electronics</th><td>Prototyping with the ESP32</td></tr>
+                        <tr><th scope="row">Programming</th><td>C++, C#</td></tr>
+                        <tr><th scope="row">Visualisation</th><td>Blender renders and animation</td></tr>
+                        <tr><th scope="row">Working with people</th><td>Communication, teamwork, leadership. Basadur profile: Generator (I bring the early ideas).</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </li>
             </ol>
           </div>
         </div>
 
         <!-- HOBBIES: copy a <li> card to add a hobby -->
-          <div class="hobbies" id="hobbies">
+                  <div class="hobbies" id="hobbies">
             <div class="hobbies__head">
               <h3>Hobbies</h3>
-              <p>Engineering isn't everything. I make time for things outside it, and getting outdoors and going new places is how I keep my life in balance.</p>
+              <p>Having balance in my life is very important to me, and getting outside and exploring new places is my favorite way to do that. I also enjoy playing sports and have personal hobbies that are unrelated to engineering.</p>
             </div>
             <div class="hobby-group">
               <span class="label hobby-group__label">Outdoors</span>
@@ -251,7 +251,7 @@
               </ul>
             </div>
             <div class="hobby-group">
-              <span class="label hobby-group__label">Off the clock</span>
+              <span class="label hobby-group__label">Other hobbies</span>
               <ul class="hobby-grid hobby-grid--small">
                 <li>
                   <button type="button" class="htile" popovertarget="hobby-basketball" aria-haspopup="dialog">
@@ -331,7 +331,69 @@
                 </li>
               </ul>
             </div>
-          </div>
+                      <div class="hobby-group adv-group">
+                        <span class="label hobby-group__label">Adventures</span>
+                        <!-- TODO: adventure photos. For each adventure NN: save assets/img/adventure-NN.webp, swap both .todo spans
+                             (strip tile + popover) for <img> with alt text, and fill in the place (h4) and date (.hpop__date).
+                             Copy a button + popover pair to add one. -->
+                        <div class="adv" data-adv-strip data-base="26">
+                          <div class="adv__viewport">
+                            <div class="adv__track">
+                              <div class="adv__set">
+                                <button type="button" class="adv__item" popovertarget="adv-01" aria-haspopup="dialog" aria-labelledby="adv-01-t adv-01-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-02" aria-haspopup="dialog" aria-labelledby="adv-02-t adv-02-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-03" aria-haspopup="dialog" aria-labelledby="adv-03-t adv-03-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-04" aria-haspopup="dialog" aria-labelledby="adv-04-t adv-04-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="adv" data-adv-strip data-base="18" data-dir="-1">
+                          <div class="adv__viewport">
+                            <div class="adv__track">
+                              <div class="adv__set">
+                                <button type="button" class="adv__item" popovertarget="adv-05" aria-haspopup="dialog" aria-labelledby="adv-05-t adv-05-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-06" aria-haspopup="dialog" aria-labelledby="adv-06-t adv-06-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-07" aria-haspopup="dialog" aria-labelledby="adv-07-t adv-07-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-08" aria-haspopup="dialog" aria-labelledby="adv-08-t adv-08-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                          <div popover id="adv-01" class="hpop hpop--single" role="dialog" aria-labelledby="adv-01-t">
+                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-01-t">Location</h4><p class="hpop__date" id="adv-01-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-01" popovertargetaction="hide">Close</button></div>
+                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
+                          </div>
+                          <div popover id="adv-02" class="hpop hpop--single" role="dialog" aria-labelledby="adv-02-t">
+                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-02-t">Location</h4><p class="hpop__date" id="adv-02-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-02" popovertargetaction="hide">Close</button></div>
+                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
+                          </div>
+                          <div popover id="adv-03" class="hpop hpop--single" role="dialog" aria-labelledby="adv-03-t">
+                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-03-t">Location</h4><p class="hpop__date" id="adv-03-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-03" popovertargetaction="hide">Close</button></div>
+                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
+                          </div>
+                          <div popover id="adv-04" class="hpop hpop--single" role="dialog" aria-labelledby="adv-04-t">
+                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-04-t">Location</h4><p class="hpop__date" id="adv-04-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-04" popovertargetaction="hide">Close</button></div>
+                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
+                          </div>
+                          <div popover id="adv-05" class="hpop hpop--single" role="dialog" aria-labelledby="adv-05-t">
+                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-05-t">Location</h4><p class="hpop__date" id="adv-05-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-05" popovertargetaction="hide">Close</button></div>
+                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
+                          </div>
+                          <div popover id="adv-06" class="hpop hpop--single" role="dialog" aria-labelledby="adv-06-t">
+                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-06-t">Location</h4><p class="hpop__date" id="adv-06-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-06" popovertargetaction="hide">Close</button></div>
+                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
+                          </div>
+                          <div popover id="adv-07" class="hpop hpop--single" role="dialog" aria-labelledby="adv-07-t">
+                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-07-t">Location</h4><p class="hpop__date" id="adv-07-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-07" popovertargetaction="hide">Close</button></div>
+                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
+                          </div>
+                          <div popover id="adv-08" class="hpop hpop--single" role="dialog" aria-labelledby="adv-08-t">
+                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-08-t">Location</h4><p class="hpop__date" id="adv-08-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-08" popovertargetaction="hide">Close</button></div>
+                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
+                          </div>
+                      </div>
+                  </div>
       </div>
     </section>
 
@@ -390,6 +452,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=3" defer></script>
+  <script src="js/main.js?v=4" defer></script>
 </body>
 </html>

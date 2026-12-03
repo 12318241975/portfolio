@@ -833,3 +833,37 @@ a {
   .hobbies .hpop__gallery { grid-template-columns: 1fr; align-self: start; max-width: 32rem; }
   .hobbies .hpop__gallery > * { order: 0 !important; translate: none !important; }
 }
+
+/* Adventures: two strips of photos running opposite ways (js/main.js drives the drift).
+   Mixed frame widths at one height, photos only; the place and date show when one opens. */
+.adv-group .label { display: block; }
+.adv { --g: var(--s1); }
+.adv + .adv { margin-top: var(--s1); }
+.adv__viewport { overflow: hidden; }
+.adv__track { display: flex; width: max-content; will-change: transform; }
+.adv__set { display: flex; gap: var(--g); padding-right: var(--g); }
+.adv__item { all: unset; box-sizing: border-box; position: relative; flex: none; display: grid; width: 14.5rem; cursor: pointer; }
+.adv__item:nth-child(3n + 1) { width: 20rem; }
+.adv__item:nth-child(3n + 2) { width: 11rem; }
+.adv__item:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.adv__img { display: block; }
+.adv__img .todo, .adv__img img { display: grid; width: 100%; height: clamp(8.5rem, 13vw, 11rem); object-fit: cover; transition: border-color 160ms ease, background-color 160ms ease; }
+.adv__item:hover .todo { border-color: var(--ink); background-color: var(--sheet); }
+.hobbies .hpop--single .hpop__gallery { grid-template-columns: minmax(0, 60rem); justify-content: center; }
+.hobbies .hpop--single .hpop__gallery > * { order: 0; translate: none; }
+.hobbies .hpop--single .hpop__bar { align-items: flex-start; }
+.hpop__place h4 { margin: 0; color: var(--sheet); font: 750 var(--step-3)/1.1 var(--font-display); font-stretch: 118%; }
+.hpop__date { margin: var(--s0) 0 0; color: rgba(244, 246, 248, 0.72); font: 600 var(--step-0)/1.3 var(--font-display); font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) {
+  .adv__viewport { overflow-x: auto; scroll-snap-type: x mandatory; }
+  .adv__item { scroll-snap-align: start; }
+}
+
+/* Skills: each row slides in from the left as it scrolls into view, scrubbed to the scroll.
+   Browsers without scroll timelines, and reduced motion, just show the table. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .note .spec tbody tr > * { animation: skill-in-left linear both; animation-timeline: view(); animation-range: entry 10% cover 32%; }
+  }
+}
+@keyframes skill-in-left { from { opacity: 0; transform: translateX(-3rem); } to { opacity: 1; transform: none; } }

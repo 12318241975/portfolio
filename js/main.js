@@ -112,30 +112,98 @@
 })();
 
 // Hobby photo spread: photos fly out from the tile that opened them.
+// Delegated on document so popovers added later (live edits, new hobbies) work too.
 (() => {
-  const pops = document.querySelectorAll(".hpop");
-  if (!pops.length) return;
+  if (!document.querySelector(".hpop, [data-adv-strip]")) return;
   document.documentElement.classList.add("js-spread");
   let origin = null;
   document.addEventListener("click", (e) => {
-    const tile = e.target.closest(".htile");
+    const tile = e.target.closest(".htile, .adv__item");
     if (tile) origin = tile.getBoundingClientRect();
-  });
-  pops.forEach((pop) => {
     // the spread fills the screen, so a click on empty space (not a photo or button) closes it
-    pop.addEventListener("click", (e) => {
-      if (e.target === pop || e.target.classList.contains("hpop__gallery") || e.target.classList.contains("hpop__bar")) pop.hidePopover();
-    });
-    pop.addEventListener("toggle", (e) => {
-      if (e.newState !== "open") { pop.classList.remove("is-spread"); return; }
-      const ox = origin ? origin.left + origin.width / 2 : innerWidth / 2;
-      const oy = origin ? origin.top + origin.height / 2 : innerHeight / 2;
-      pop.querySelectorAll(".hpop__gallery > *").forEach((el) => {
-        const r = el.getBoundingClientRect();
-        el.style.setProperty("--dx", `${ox - (r.left + r.width / 2)}px`);
-        el.style.setProperty("--dy", `${oy - (r.top + r.height / 2)}px`);
-      });
-      pop.classList.add("is-spread");
-    });
+    const pop = e.target.closest(".hpop");
+    if (pop && (e.target === pop || e.target.classList.contains("hpop__gallery") || e.target.classList.contains("hpop__bar"))) pop.hidePopover();
   });
+  document.addEventListener("toggle", (e) => {
+    const pop = e.target;
+    if (!(pop instanceof HTMLElement) || !pop.classList.contains("hpop")) return;
+    if (e.newState !== "open") { pop.classList.remove("is-spread"); return; }
+    const ox = origin ? origin.left + origin.width / 2 : innerWidth / 2;
+    const oy = origin ? origin.top + origin.height / 2 : innerHeight / 2;
+    pop.querySelectorAll(".hpop__gallery > *").forEach((el) => {
+      const r = el.getBoundingClientRect();
+      el.style.setProperty("--dx", `${ox - (r.left + r.width / 2)}px`);
+      el.style.setProperty("--dy", `${oy - (r.top + r.height / 2)}px`);
+    });
+    pop.classList.add("is-spread");
+  }, true);
+})();
+
+// Adventures strip: drifts slowly, speeds up while the page scrolls and follows the
+// scroll direction (scroll up and it runs the other way). Slows right down under the
+// pointer so a photo is easy to click. Reduced motion: no drift, the strip scrolls by hand.
+(() => {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+  const strips = new Set();
+  let dir = 1, boost = 0, lastY = scrollY;
+
+  addEventListener("scroll", () => {
+    const dy = scrollY - lastY;
+    lastY = scrollY;
+    if (!dy) return;
+    dir = dy > 0 ? 1 : -1;
+    boost = Math.min(boost + Math.abs(dy) * 5, 1400);
+  }, { passive: true });
+
+  function setup(strip) {
+    strip.dataset.advInit = "";
+    const viewport = strip.querySelector(".adv__viewport");
+    const track = strip.querySelector(".adv__track");
+    const set = track.querySelector(".adv__set");
+    const st = { strip, viewport, track, set, x: 0, period: 0, slow: 1, visible: true,
+      base: parseFloat(strip.dataset.base || "24"), sign: parseFloat(strip.dataset.dir || "1") };
+
+    const fill = () => {
+      track.querySelectorAll("[data-adv-clone]").forEach((c) => c.remove());
+      st.period = set.offsetWidth;
+      if (!st.period || reduce.matches) return;
+      // enough copies that the loop never shows a gap
+      while (track.scrollWidth < viewport.clientWidth + st.period) {
+        const c = set.cloneNode(true);
+        c.dataset.advClone = "";
+        c.setAttribute("aria-hidden", "true");
+        c.querySelectorAll("button").forEach((b) => b.tabIndex = -1);
+        track.append(c);
+      }
+    };
+    new ResizeObserver(fill).observe(viewport);
+    new IntersectionObserver(([en]) => { st.visible = en.isIntersecting; }).observe(strip);
+    const hold = (on) => () => { st.held = on; };
+    viewport.addEventListener("pointerenter", hold(true));
+    viewport.addEventListener("pointerleave", hold(false));
+    viewport.addEventListener("focusin", hold(true));
+    viewport.addEventListener("focusout", hold(false));
+    reduce.addEventListener("change", () => { track.style.transform = ""; fill(); });
+    fill();
+    strips.add(st);
+  }
+
+  let last = performance.now();
+  function frame(t) {
+    const dt = Math.min((t - last) / 1000, 0.05);
+    last = t;
+    document.querySelectorAll("[data-adv-strip]:not([data-adv-init])").forEach(setup);
+    boost *= Math.pow(0.03, dt); // a scroll burst fades out over about a second
+    if (!reduce.matches) {
+      strips.forEach((st) => {
+        if (!st.visible || !st.period || !st.strip.isConnected || !st.strip.offsetParent) return;
+        st.slow += ((st.held ? 0.15 : 1) - st.slow) * Math.min(dt * 6, 1);
+        st.x -= dir * st.sign * (st.base + boost) * st.slow * dt;
+        st.x = ((st.x % st.period) - st.period) % st.period;
+        st.track.style.transform = `translate3d(${st.x}px, 0, 0)`;
+      });
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
 })();

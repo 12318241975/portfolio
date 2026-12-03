@@ -43,6 +43,8 @@ Headshot: save as `assets/img/kai-headshot.webp` (4:5 ratio) and follow the comm
 
 Hobby photos: in `index.html` under **Hobbies**, each hobby is one `<li>` with a tile button and a full-screen photo spread. Each spread has a comment with the file names to use (for example `assets/img/hobby-skiing-1.webp`, `-2`, `-3`, 4:3 ratio). Replace each `<span class="todo">…</span>` with an `<img src="…" alt="what the photo shows">`, and do the same for the tile's own photo. The text under the photos is the `<p class="hpop__text">` line. To add a hobby, copy a whole `<li>` and give its `popovertarget` and `id` a new matching name.
 
+Adventure photos: under **Adventures** each photo is a `<button class="adv__item">` in one of the two strips plus a matching popover (`adv-01` to `adv-08`). Save the photo (for example `assets/img/adventure-01.webp`), replace both `<span class="todo">…</span>` spans (strip and popover) with an `<img>` with alt text, then fill in the location (the `<h4>`) and the date (`hpop__date`). To add one, copy a button and its popover and give them a new matching id.
+
 ## Embed the reflection video
 
 1. Upload to YouTube (Unlisted is fine).
@@ -67,6 +69,7 @@ All links are relative, so it works from any folder name.
 |---|---|
 | `index.html` About | Headshot (Q10) |
 | `index.html` Hobbies | Photos for the seven hobbies (tile + 3 per spread); longer descriptions if wanted |
+| `index.html` Adventures | Eight adventure photos, each with location and date |
 | `projects/seepwell.html` Results | Life-cycle / Report 5 takeaways (Q20) |
 | `reflection.html` | Video, plus What? / So what? / Now what? / Information gap notes (Q25, Q26) |
 
@@ -83,4 +86,4 @@ Current: "A simple subsurface watering system that keeps farms growing through d
 - The look is an engineering drawing: slate drawing film, graphite ink, drafting-blue lines, and markup red reserved for dimensions and for Kai's own work (the contribution panel).
 - The landing drawing "plots" itself on load. Visitors with reduced motion turned on see it finished straight away. Add `?static` to the URL to skip the animation.
 - Colours, fonts and spacing are CSS variables at the top of `css/style.css`.
-- After editing `css/style.css`, bump the version on the stylesheet link in all three pages (`style.css?v=5` to `?v=6`, and so on; same for `main.js?v=`). Otherwise browsers that already visited may keep showing the old styles.
+- After editing `css/style.css`, bump the version on the stylesheet link in all three pages (currently `style.css?v=8` and `main.js?v=4`; raise the number after each edit). Otherwise browsers that already visited may keep showing the old styles.
