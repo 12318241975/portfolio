@@ -41,6 +41,8 @@ then visit http://127.0.0.1:5510/
 
 Headshot: save as `assets/img/kai-headshot.webp` (4:5 ratio) and follow the comment marked `TODO Q10` in `index.html`.
 
+Hobby photos: in `index.html` under **Hobbies**, each card has a comment with the exact file name to use (for example `assets/img/hobby-skiing.webp`, 4:3 ratio). Save the photo under that name, then replace the `<div class="todo">…</div>` inside that card with the `<img>` line from the comment and write alt text describing the photo. To add a hobby, copy a whole `<li>` card.
+
 ## Embed the reflection video
 
 1. Upload to YouTube (Unlisted is fine).
@@ -64,6 +66,7 @@ All links are relative, so it works from any folder name.
 | Where | What |
 |---|---|
 | `index.html` About | Headshot (Q10) |
+| `index.html` Hobbies | Seven hobby photos; check the one-line captions |
 | `projects/seepwell.html` Results | Life-cycle / Report 5 takeaways (Q20) |
 | `reflection.html` | Video, plus What? / So what? / Now what? / Information gap notes (Q25, Q26) |
 

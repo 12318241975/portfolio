@@ -762,3 +762,17 @@ a {
   .dtable--stack td::before { content: attr(data-label); display: block; color: var(--steel); font-size: var(--step--1); font-weight: 550; margin-top: 0.35rem; }
   .dtable--stack .num { display: inline-block; margin-right: var(--s3); }
 }
+
+/* hobbies showcase (About) */
+.hobbies { margin-top: var(--s6); padding-top: var(--s5); border-top: var(--hair); }
+.hobbies__head { max-width: 44rem; margin-bottom: var(--s4); }
+.hobbies__head h3 { font-size: var(--step-3); font-weight: 750; font-stretch: 118%; margin-bottom: var(--s1); }
+.hobbies__head p { font-size: var(--step-1); line-height: 1.45; }
+.hobby-group + .hobby-group { margin-top: var(--s5); }
+.hobby-group__label { display: block; padding-bottom: var(--s1); margin-bottom: var(--s2); border-bottom: 1.5px solid var(--ink); }
+.hobby-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s4) var(--s3);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+.hobby-grid--small { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: var(--s3) var(--s2); }
+@media (min-width: 64rem) { .hobby-grid--small { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.hobby__img .todo, .hobby__img img { display: grid; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.hobby__img img { display: block; border: 1px solid var(--rule-strong); }

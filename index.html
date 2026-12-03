@@ -37,12 +37,13 @@
         <!-- Plan view of an RC aircraft, plotted on load. Labels only, no
              dimension values: this is an illustration, not a real drawing. -->
         <svg class="plan" viewBox="0 0 1000 600" role="img" aria-labelledby="plan-title">
-          <title id="plan-title">Line drawing, plan view, of a small RC aircraft: 1000 mm wingspan, 170 mm chord, 1250 mm overall length</title>
+          <title id="plan-title">Line drawing, plan view, of a small RC aircraft: 1000 mm wingspan, 170 mm chord, 950 mm overall length</title>
+          <g transform="translate(80 0)">
           <!-- centre lines -->
-          <path class="ln ln--center" data-d="1" d="M130 300H860"/>
+          <path class="ln ln--center" data-d="1" d="M130 300H700"/>
           <path class="ln ln--center" data-d="2" d="M416 24V576"/>
           <!-- fuselage -->
-          <path class="ln" data-d="1" pathLength="1" d="M182 300C196 284 228 277 300 276L760 290L820 296V304L760 310L300 324C228 323 196 316 182 300Z"/>
+          <path class="ln" data-d="1" pathLength="1" d="M182 300C196 284 228 277 300 276L600 290L660 296V304L600 310L300 324C228 323 196 316 182 300Z"/>
           <!-- propeller + spinner -->
           <path class="ln" data-d="2" pathLength="1" d="M168 236H176V364H168Z"/>
           <path class="ln ln--thin" data-d="2" pathLength="1" d="M176 300m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0"/>
@@ -55,9 +56,9 @@
           <!-- aileron hinge lines -->
           <path class="ln ln--hidden" data-d="4" d="M436 48L441 210M436 552L441 390"/>
           <!-- tailplane -->
-          <path class="ln" data-d="4" pathLength="1" d="M748 291L752 214L796 218L801 294"/>
-          <path class="ln" data-d="4" pathLength="1" d="M748 309L752 386L796 382L801 306"/>
-          <path class="ln ln--hidden" data-d="5" d="M781 220L783 380"/>
+          <path class="ln" data-d="4" pathLength="1" d="M588 291L592 214L636 218L641 294"/>
+          <path class="ln" data-d="4" pathLength="1" d="M588 309L592 386L636 382L641 306"/>
+          <path class="ln ln--hidden" data-d="5" d="M621 220L623 380"/>
 
           <!-- dimensions: span -->
           <path class="dim" data-d="5" pathLength="1" d="M462 40H556M462 560H556"/>
@@ -70,17 +71,18 @@
           <path class="dim-arrow" data-d="6" d="M376 18l14-5v10zM456 18l-14-5v10z"/>
           <text data-d="6" x="470" y="23">170 mm</text>
           <!-- overall length -->
-          <path class="dim" data-d="6" pathLength="1" d="M168 372V594M820 312V594"/>
-          <path class="dim" data-d="6" pathLength="1" d="M180 584H808"/>
-          <path class="dim-arrow" data-d="6" d="M170 584l14-5v10zM818 584l-14-5v10z"/>
-          <text data-d="7" x="580" y="576">1250 mm</text>
+          <path class="dim" data-d="6" pathLength="1" d="M168 372V594M660 312V594"/>
+          <path class="dim" data-d="6" pathLength="1" d="M180 584H648"/>
+          <path class="dim-arrow" data-d="6" d="M170 584l14-5v10zM658 584l-14-5v10z"/>
+          <text data-d="7" x="210" y="576">950 mm</text>
           <!-- leader callout -->
           <path class="dim" data-d="7" pathLength="1" d="M318 290L262 150H118"/>
           <circle class="dim-arrow" data-d="7" cx="318" cy="290" r="3.5"/>
           <text data-d="7" x="118" y="140">Where it started</text>
 
           <!-- plotter pen (decorative) -->
-          <circle class="pen" r="4" style="offset-path: path('M182 300C196 284 228 277 300 276L760 290L820 296V304L760 310L300 324C228 323 196 316 182 300Z');"/>
+          <circle class="pen" r="4" style="offset-path: path('M182 300C196 284 228 277 300 276L600 290L660 296V304L600 310L300 324C228 323 196 316 182 300Z');"/>
+          </g>
         </svg>
 
         <a class="unfold label" href="#about">
@@ -176,16 +178,81 @@
                   </table>
                 </div>
               </li>
-              <li class="note">
-                <span class="note__no" aria-hidden="true">5</span>
-                <div>
-                  <h3>Outside class</h3>
-                  <ul class="tags" aria-label="Interests">
-                    <li>Skiing</li><li>Hiking</li><li>Basketball</li><li>Working on cars</li><li>Game dev</li><li>Blender animation</li>
-                  </ul>
-                </div>
-              </li>
             </ol>
+          </div>
+        </div>
+
+        <!-- HOBBIES: copy a <li> card to add a hobby -->
+        <div class="hobbies" id="hobbies">
+          <div class="hobbies__head">
+            <h3>Hobbies</h3>
+            <p>Engineering isn't everything. I make time for things outside it, and getting outdoors and going new places is how I keep my life in balance.</p>
+          </div>
+          <div class="hobby-group">
+            <span class="label hobby-group__label">Outdoors</span>
+            <ul class="hobby-grid">
+              <li>
+                <figure class="fig hobby">
+                  <!-- TODO: photo. Save as assets/img/hobby-skiing.webp (4:3) and replace the .todo div with
+                       <img src="assets/img/hobby-skiing.webp" alt="..." width="1200" height="900" loading="lazy"> -->
+                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
+                  <figcaption><b>Skiing.</b> Time on the slopes in winter.</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure class="fig hobby">
+                  <!-- TODO: photo. Save as assets/img/hobby-hiking.webp (4:3) and replace the .todo div with
+                       <img src="assets/img/hobby-hiking.webp" alt="..." width="1200" height="900" loading="lazy"> -->
+                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
+                  <figcaption><b>Hiking.</b> Trails, views and getting somewhere new on foot.</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure class="fig hobby">
+                  <!-- TODO: photo. Save as assets/img/hobby-photography.webp (4:3) and replace the .todo div with
+                       <img src="assets/img/hobby-photography.webp" alt="..." width="1200" height="900" loading="lazy"> -->
+                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
+                  <figcaption><b>Photography.</b> Taking a camera along to the places I go.</figcaption>
+                </figure>
+              </li>
+            </ul>
+          </div>
+          <div class="hobby-group">
+            <span class="label hobby-group__label">Off the clock</span>
+            <ul class="hobby-grid hobby-grid--small">
+              <li>
+                <figure class="fig hobby">
+                  <!-- TODO: photo. Save as assets/img/hobby-basketball.webp (4:3) and replace the .todo div with
+                       <img src="assets/img/hobby-basketball.webp" alt="..." width="1200" height="900" loading="lazy"> -->
+                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
+                  <figcaption><b>Basketball.</b> A team sport, and a good way to switch off.</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure class="fig hobby">
+                  <!-- TODO: photo. Save as assets/img/hobby-cars.webp (4:3) and replace the .todo div with
+                       <img src="assets/img/hobby-cars.webp" alt="..." width="1200" height="900" loading="lazy"> -->
+                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
+                  <figcaption><b>Working on cars.</b> Diagnosing and fixing real machines, first with my grandpa, later with a friend.</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure class="fig hobby">
+                  <!-- TODO: photo. Save as assets/img/hobby-blender.webp (4:3) and replace the .todo div with
+                       <img src="assets/img/hobby-blender.webp" alt="..." width="1200" height="900" loading="lazy"> -->
+                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
+                  <figcaption><b>Blender animation.</b> Modelling and rendering: the same skills behind the Seepwell visuals.</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure class="fig hobby">
+                  <!-- TODO: photo. Save as assets/img/hobby-gamedev.webp (4:3) and replace the .todo div with
+                       <img src="assets/img/hobby-gamedev.webp" alt="..." width="1200" height="900" loading="lazy"> -->
+                  <div class="hobby__img"><div class="todo"><strong>Photo coming soon</strong></div></div>
+                  <figcaption><b>Game dev.</b> Making games, where code and design meet.</figcaption>
+                </figure>
+              </li>
+            </ul>
           </div>
         </div>
       </div>

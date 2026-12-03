@@ -263,6 +263,9 @@ Ink-bordered pair of buttons divided by a 1.5px rule; the pressed one fills ink 
 ### Chips (tags)
 - **Style:** sheet ground, 1px hard-rule border, Archivo 550 0.9375rem, square. Interests and skills lists only; not interactive.
 
+### Hobbies showcase
+Closes the About section after a hairline rule. An h3 at step-3, set at 118% width like the display headings, then a one-sentence lead in body serif. Hobbies sit in two groups, each opened by a steel label over a 1.5px ink rule: "Outdoors" (3-up, minimum 16rem) and "Off the clock" (4-up from 64rem, pairs on phones). Each card is a figure: a 4:3 photo (or a `.todo` slot until Kai supplies one) and a caption that opens with the hobby name in bold Archivo. Captions are never dropped, even when the photo arrives.
+
 ### Contribution panel
 A full 1.5px markup-red border around a sheet panel (padding 2rem), list items with red stroked check icons. Never a coloured side stripe.
 
