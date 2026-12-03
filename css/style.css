@@ -10,6 +10,7 @@
   font-family: "Archivo";
   font-style: normal;
   font-weight: 100 900;
+  font-stretch: 62% 125%;
   font-display: swap;
   src: url("../assets/fonts/archivo-latin.woff2") format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
@@ -18,6 +19,7 @@
   font-family: "Archivo";
   font-style: normal;
   font-weight: 100 900;
+  font-stretch: 62% 125%;
   font-display: swap;
   src: url("../assets/fonts/archivo-latin-ext.woff2") format("woff2");
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
@@ -112,6 +114,7 @@ h1, h2, h3, h4 {
   text-wrap: balance;
 }
 h2 { font-size: var(--step-4); font-weight: 750; }
+h1, h2 { font-stretch: 118%; }
 h3 { font-size: var(--step-2); font-weight: 700; letter-spacing: -0.01em; }
 h4 { font-size: var(--step-1); font-weight: 650; letter-spacing: 0; }
 p { margin: 0 0 var(--s2); max-width: var(--measure); text-wrap: pretty; }
@@ -553,14 +556,14 @@ a {
     font: 500 0.875rem/1.3 var(--font-display); color: var(--steel); text-decoration: none;
   }
   .toc a span:first-child { color: var(--steel); font-variant-numeric: tabular-nums; }
-  .toc a[aria-current="true"] { color: var(--ink); border-left-color: var(--red); font-weight: 650; }
-  .toc a[aria-current="true"] span:first-child { color: var(--red); }
+  .toc a[aria-current="true"] { color: var(--ink); border-left-color: var(--blue); font-weight: 650; }
+  .toc a[aria-current="true"] span:first-child { color: var(--blue); }
 }
 
 .psec { padding-block: var(--s6) var(--s5); border-bottom: var(--hair); }
 .psec:last-child { border-bottom: 0; }
 .psec__head { display: grid; grid-template-columns: auto 1fr; gap: var(--s0) var(--s2); align-items: baseline; margin-bottom: var(--s3); }
-.psec__no { font: 700 var(--step-1)/1 var(--font-display); color: var(--red); font-variant-numeric: tabular-nums; }
+.psec__no { font: 700 var(--step-1)/1 var(--font-display); color: var(--blue); font-variant-numeric: tabular-nums; }
 .psec__head h2 { font-size: var(--step-3); }
 .psec__head .lede { grid-column: 2; color: var(--steel); font-size: var(--step-1); line-height: 1.45; margin-top: var(--s0); max-width: 52ch; }
 .psub { margin-top: var(--s5); }
@@ -587,16 +590,15 @@ a {
 .figs { display: grid; gap: var(--s3); grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
 
 /* stat comparison bars */
-.bars { display: grid; gap: var(--s2); font-family: var(--font-display); }
+.bars { display: grid; gap: var(--s2); font-family: var(--font-display); container-type: inline-size; }
 .bar { display: grid; grid-template-columns: minmax(8rem, 12rem) minmax(0, 1fr) minmax(5.5rem, auto); gap: var(--s1) var(--s2); align-items: center; }
 .bar__track { position: relative; height: 1.75rem; background: var(--film-2); }
 .bar__fill { position: absolute; inset: 0 auto 0 0; background: var(--blue); width: var(--w); }
 .bar__fill--muted { background: var(--rule-strong); }
-.bar__fill--red { background: var(--red); }
 .bar__val { font-weight: 650; font-size: 0.9375rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .bar__name { font-size: 0.9375rem; font-weight: 550; line-height: 1.25; }
 .bar--win .bar__name { font-weight: 750; }
-@media (max-width: 34rem) { .bar { grid-template-columns: minmax(0, 1fr) auto; } .bar__name { grid-column: 1 / -1; } }
+@container (max-width: 30rem) { .bar { grid-template-columns: minmax(0, 1fr) auto; row-gap: 0.35rem; } .bar__name { grid-column: 1 / -1; } }
 
 /* data tables on the project page */
 .dtable-wrap { overflow-x: auto; border-top: 1.5px solid var(--ink); }
@@ -739,4 +741,37 @@ a {
   .site-footer__inner > div:nth-child(odd) { border-right: var(--hair); }
   .site-footer__inner > div:nth-child(even) { padding-left: var(--s2); }
   .site-footer__inner > div:nth-child(-n+2) { border-bottom: var(--hair); }
+}
+
+/* Fig. 9 legend: line keys as HTML text so they never clip and stay readable on phones */
+.legend { list-style: none; margin: var(--s2) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s1) var(--s3);
+  font-family: var(--font-display); font-size: var(--step--1); color: var(--ink); }
+.legend li { display: flex; align-items: center; gap: 0.5rem; }
+.legend i { width: 1.5rem; height: 0; border-top: 2.5px solid var(--c); }
+.legend i.dash { border-top: 1.5px dashed var(--ink); }
+
+/* phone-length labels inside drawings */
+.lbl-short, .venn-key { display: none; }
+@media (max-width: 34rem) {
+  .lbl-long { display: none; }
+  .lbl-short { display: inline; }
+  .seep text { font-size: 28px; }
+  .chart text { font-size: 26px; }
+  .venn text { font-size: 30px; }
+  .venn .axis { font-size: 34px; }
+  .venn-keys text { font-size: 40px; font-weight: 750; }
+  .venn-key { display: grid; gap: 0.4rem; margin: var(--s2) 0 0; font-family: var(--font-display); font-size: var(--step--1); }
+  .venn-key div { display: grid; grid-template-columns: 1.5rem 1fr; }
+  .venn-key dt { font-weight: 750; }
+  .venn-key dd { margin: 0; }
+}
+
+/* data tables become labelled blocks on phones so no column is ever off-screen */
+@media (max-width: 34rem) {
+  .dtable--stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .dtable--stack, .dtable--stack tbody, .dtable--stack tr, .dtable--stack th, .dtable--stack td { display: block; }
+  .dtable--stack tr { padding: var(--s2) 0; border-bottom: var(--hair); }
+  .dtable--stack th, .dtable--stack td { border: 0; padding: 0.15rem 0; text-align: left !important; }
+  .dtable--stack td::before { content: attr(data-label); display: block; color: var(--steel); font-size: var(--step--1); font-weight: 550; margin-top: 0.35rem; }
+  .dtable--stack .num { display: inline-block; margin-right: var(--s3); }
 }

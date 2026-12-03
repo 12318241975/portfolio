@@ -32,7 +32,6 @@
       <div class="wrap">
         <div class="proj-hero__grid">
           <div>
-            <span class="label">Drawing 001, APSC 169 team design project, fall 2026</span>
             <h1>Seepwell</h1>
             <p class="proj-hero__pitch">Buried clay pipes that water crops from below, letting dry soil pull only the water it needs.</p>
             <p>Our five-person team designed a drought-resilient irrigation system for Okanagan family farms. Water from a gravity-fed tank flows through porous clay pipes buried under each crop row and seeps out through the pipe walls, straight to the roots, so almost none is lost to evaporation.</p>
@@ -121,6 +120,7 @@
                   <text class="axis" x="120" y="64" fill="#1d4f91">Power</text>
                   <text class="axis" x="600" y="64">Urgency</text>
                   <text class="axis" x="400" y="566" text-anchor="middle">Legitimacy</text>
+                  <g class="lbl-long">
                   <text x="225" y="170" text-anchor="middle">External</text><text x="225" y="188" text-anchor="middle">investors</text>
                   <text x="292" y="322" text-anchor="middle">Local and</text><text x="292" y="340" text-anchor="middle">provincial</text><text x="292" y="358" text-anchor="middle">government</text>
                   <text x="508" y="322" text-anchor="middle">Food-insecure</text><text x="508" y="340" text-anchor="middle">residents,</text><text x="508" y="358" text-anchor="middle">farm workers</text>
@@ -132,7 +132,22 @@
                     <text x="400" y="292" text-anchor="middle" style="font-weight:700;font-size:13px">Fresh produce</text>
                     <text x="400" y="308" text-anchor="middle" style="font-weight:700;font-size:13px">growers</text>
                   </g>
+                  </g>
+                  <g class="lbl-short venn-keys">
+                    <text x="215" y="190" text-anchor="middle">A</text>
+                    <text x="295" y="345" text-anchor="middle">B</text>
+                    <text x="505" y="345" text-anchor="middle">C</text>
+                    <text x="400" y="480" text-anchor="middle">D</text>
+                    <text x="400" y="285" text-anchor="middle">E</text>
+                  </g>
                 </svg>
+                <dl class="venn-key">
+                  <div><dt>A</dt><dd>External investors (power)</dd></div>
+                  <div><dt>B</dt><dd>Local and provincial government (power, legitimacy)</dd></div>
+                  <div><dt>C</dt><dd>Food-insecure residents, farm workers (urgency, legitimacy)</dd></div>
+                  <div><dt>D</dt><dd>General consumers (legitimacy)</dd></div>
+                  <div><dt>E</dt><dd><b>Water authorities, Syilx Okanagan Nation, fresh produce growers (all three)</b></dd></div>
+                </dl>
               </div>
               <figcaption><b>Fig. 3.</b> Salience model from Report 2, redrawn. The centre, where power, urgency and legitimacy overlap, holds the stakeholders the design must satisfy first.</figcaption>
             </figure>
@@ -177,16 +192,16 @@
                   <path d="M418 275H500M418 80H500" stroke="#b3302a" stroke-width="1.2"/>
                   <path d="M488 92V263" stroke="#b3302a" stroke-width="1.2"/>
                   <path d="M488 82l-5 13h10zM488 273l-5-13h10z" fill="#b3302a"/>
-                  <text class="t-red" x="500" y="172">300 mm to top of pipe</text>
+                  <text class="t-red lbl-long" x="500" y="172">300 mm to top of pipe</text><text class="t-red lbl-short" x="500" y="172">300 mm</text>
                   <!-- bore / wall leader -->
                   <path d="M402 325L452 372H560" stroke="#b3302a" stroke-width="1.2" fill="none"/>
-                  <text class="t-red" x="458" y="364">75 mm bore, 12 mm clay wall</text>
+                  <text class="t-red lbl-long" x="458" y="364">75 mm bore, 12 mm clay wall</text><text class="t-red lbl-short" x="458" y="364">75 bore, 12 wall</text>
                   <!-- frost line -->
                   <line x1="0" y1="470" x2="760" y2="470" stroke="#556677" stroke-width="1.4" stroke-dasharray="10 6"/>
-                  <text class="t-steel" x="16" y="460">Frost depth, West Kelowna: 600 mm</text>
+                  <text class="t-steel lbl-long" x="16" y="460">Frost depth, West Kelowna: 600 mm</text><text class="t-steel lbl-short" x="16" y="460">Frost depth 600 mm</text>
                   <!-- state labels -->
-                  <text class="t-blue state-dry" x="16" y="116">Dry soil: water seeps out</text>
-                  <text class="t-blue state-moist" x="16" y="116">Moist soil: seepage slows</text>
+                  <text class="t-blue state-dry lbl-long" x="16" y="116">Dry soil: water seeps out</text><text class="t-blue state-dry lbl-short" x="16" y="116">Dry: water seeps out</text>
+                  <text class="t-blue state-moist lbl-long" x="16" y="116">Moist soil: seepage slows</text><text class="t-blue state-moist lbl-short" x="16" y="116">Moist: seepage slows</text>
                   <text class="t-steel" x="16" y="60">Ground surface</text>
                 </svg>
               </div>
@@ -231,7 +246,7 @@
               <figure class="fig">
                 <div class="fig__frame fig__frame--pad">
                   <div class="bars" role="img" aria-label="Weighted decision matrix scores out of 5: underground clay piping 4.40, mulched clay piping 4.17, sub-irrigated raised bed 3.24, mulched sub-irrigated raised bed 3.24, tiered farm 2.78, aquaponics 2.13.">
-                    <div class="bar bar--win"><span class="bar__name">Underground clay piping</span><div class="bar__track"><span class="bar__fill bar__fill--red" style="--w: 88%"></span></div><span class="bar__val">4.40</span></div>
+                    <div class="bar bar--win"><span class="bar__name">Underground clay piping</span><div class="bar__track"><span class="bar__fill" style="--w: 88%"></span></div><span class="bar__val">4.40</span></div>
                     <div class="bar"><span class="bar__name">Mulched clay piping</span><div class="bar__track"><span class="bar__fill" style="--w: 83.4%"></span></div><span class="bar__val">4.17</span></div>
                     <div class="bar"><span class="bar__name">Sub-irrigated raised bed</span><div class="bar__track"><span class="bar__fill" style="--w: 64.8%"></span></div><span class="bar__val">3.24</span></div>
                     <div class="bar"><span class="bar__name">Mulched raised bed</span><div class="bar__track"><span class="bar__fill bar__fill--muted" style="--w: 64.8%"></span></div><span class="bar__val">3.24</span></div>
@@ -239,7 +254,7 @@
                     <div class="bar"><span class="bar__name">Aquaponics</span><div class="bar__track"><span class="bar__fill bar__fill--muted" style="--w: 42.6%"></span></div><span class="bar__val">2.13</span></div>
                   </div>
                 </div>
-                <figcaption><b>Fig. 6.</b> Weighted decision matrix scores (out of 5). Weights: water use 33%, maintenance 23%, installation 23%, emissions 14%, time to implement 7%. The top three, in blue and red, went on to preliminary testing.</figcaption>
+                <figcaption><b>Fig. 6.</b> Weighted decision matrix scores (out of 5). Weights: water use 33%, maintenance 23%, installation 23%, emissions 14%, time to implement 7%. The top three, in blue, went on to preliminary testing.</figcaption>
               </figure>
             </div>
           </div>
@@ -254,13 +269,13 @@
               <figcaption><b>Fig. 7.</b> Low-fidelity sketches of the three finalists: underground clay piping, mulched clay piping, and a sub-irrigated raised bed. Each rested on one assumption that could sink it.</figcaption>
             </figure>
             <div class="dtable-wrap">
-              <table class="dtable">
+              <table class="dtable dtable--stack">
                 <caption class="visually-hidden">Riskiest assumption and quick test for each of the top three solutions</caption>
                 <thead><tr><th scope="col">Solution</th><th scope="col">Riskiest assumption</th><th scope="col">Quick test</th><th scope="col">Result</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">Underground clay piping</th><td>Water seeps out fast enough for crops</td><td>Clay irrigation studies</td><td><strong>Held:</strong> about 75–100 L/kg vs 250 L/kg conventional</td></tr>
-                  <tr><th scope="row">Mulched clay piping</th><td>Mulch saves enough water to pay for itself</td><td>Cost vs water-saved calculation</td><td><strong>Failed:</strong> yearly mulch cost outweighs savings</td></tr>
-                  <tr><th scope="row">Sub-irrigated raised bed</th><td>Farms are small scale</td><td>Okanagan farm-size research</td><td><strong>Failed:</strong> large fields make it too labour-intensive</td></tr>
+                  <tr><th scope="row" data-label="Solution">Underground clay piping</th><td data-label="Riskiest assumption">Water seeps out fast enough for crops</td><td data-label="Quick test">Clay irrigation studies</td><td data-label="Result"><strong>Held:</strong> about 75–100 L/kg vs 250 L/kg conventional</td></tr>
+                  <tr><th scope="row" data-label="Solution">Mulched clay piping</th><td data-label="Riskiest assumption">Mulch saves enough water to pay for itself</td><td data-label="Quick test">Cost vs water-saved calculation</td><td data-label="Result"><strong>Failed:</strong> yearly mulch cost outweighs savings</td></tr>
+                  <tr><th scope="row" data-label="Solution">Sub-irrigated raised bed</th><td data-label="Riskiest assumption">Farms are small scale</td><td data-label="Quick test">Okanagan farm-size research</td><td data-label="Result"><strong>Failed:</strong> large fields make it too labour-intensive</td></tr>
                 </tbody>
               </table>
             </div>
@@ -291,17 +306,19 @@
                     <line x1="345.7" y1="20" x2="345.7" y2="300" stroke="#b3302a" stroke-width="1" stroke-dasharray="4 4"/>
                     <text x="352" y="36" style="fill:#b3302a;font-weight:600">chosen: 12 mm</text>
                     <line x1="60" y1="282.5" x2="575" y2="282.5" stroke="#1c2733" stroke-width="1.2" stroke-dasharray="7 5"/>
-                    <text x="572" y="276" text-anchor="end" style="fill:#1c2733">ratio 1 = fails below</text>
                     <polyline points="60,209 202.9,167 345.7,119.75 560,42.75" fill="none" stroke="#1d4f91" stroke-width="2.5"/>
                     <polyline points="60,259.75 202.9,240.5 345.7,219.5 560,186.25" fill="none" stroke="#556677" stroke-width="2.5"/>
                     <polyline points="60,291.25 202.9,287.75 345.7,284.25 560,277.25" fill="none" stroke="#b3302a" stroke-width="2.5"/>
                     <text class="val" x="345.7" y="110" text-anchor="middle">10.3</text>
                     <text class="val" x="345.7" y="210" text-anchor="middle">4.6</text>
                     <text class="val" x="368" y="300">0.9</text>
-                    <text x="566" y="46" style="fill:#1d4f91">soil only</text>
-                    <text x="470" y="186" style="fill:#556677">soil + person</text>
-                    <text x="400" y="262" style="fill:#b3302a">soil + person, weak 1 MPa clay</text>
                   </svg>
+                  <ul class="legend" aria-hidden="true">
+                    <li><i style="--c:#1d4f91"></i>Soil only, 5 MPa clay</li>
+                    <li><i style="--c:#556677"></i>Soil + 100 kg person, 5 MPa clay</li>
+                    <li><i style="--c:#b3302a"></i>Soil + person, weak 1 MPa clay</li>
+                    <li><i class="dash"></i>Ratio 1: fails below</li>
+                  </ul>
                 </div>
                 <figcaption><b>Fig. 9.</b> Ring-bending check: the 12 mm wall holds 4.6× the soil plus a 100 kg person at 5 MPa clay strength, but fails if fired clay is as weak as 1 MPa (needs about 1.1 MPa). The calculation was set up with AI help and checked by the team. <span class="src">Report 4, Table 4.</span></figcaption>
               </figure>
@@ -451,15 +468,15 @@
             </figure>
           </div>
           <div class="dtable-wrap" style="margin-top: var(--s4)">
-            <table class="dtable">
+            <table class="dtable dtable--stack">
               <caption class="visually-hidden">Mitigations for high and extreme risks</caption>
               <thead><tr><th scope="col">Risk</th><th scope="col">Mitigation</th><th scope="col" class="num">Before</th><th scope="col" class="num">After</th></tr></thead>
               <tbody>
-                <tr><th scope="row">R2 Freezing cracks pipes</th><td>Drain sloped rows before frost; winter mulch; ASTM C67 freeze-thaw test on saturated samples</td><td class="num">16</td><td class="num">8</td></tr>
-                <tr><th scope="row">R4 Drought empties tank</th><td>Tank sized for the dry season; backup supply; mulch; crop insurance</td><td class="num">16</td><td class="num">9</td></tr>
-                <tr><th scope="row">R1 Pipes crack or leak</th><td>Crush test to 1.1 MPa or 15 mm wall; shrinkage test and oversized moulds; geotextile joints; marked walkways</td><td class="num">12</td><td class="num">8</td></tr>
-                <tr><th scope="row">R7 Growers don't adopt</th><td>Pilot row that measures water saved; staged installation</td><td class="num">12</td><td class="num">8</td></tr>
-                <tr><th scope="row">R3 Worker hurt</th><td>Ground-level tank where possible, or anchored stand under 3 m; gloves for clay</td><td class="num">10</td><td class="num">5</td></tr>
+                <tr><th scope="row" data-label="Risk">R2 Freezing cracks pipes</th><td data-label="Mitigation">Drain sloped rows before frost; winter mulch; ASTM C67 freeze-thaw test on saturated samples</td><td class="num" data-label="Before">16</td><td class="num" data-label="After">8</td></tr>
+                <tr><th scope="row" data-label="Risk">R4 Drought empties tank</th><td data-label="Mitigation">Tank sized for the dry season; backup supply; mulch; crop insurance</td><td class="num" data-label="Before">16</td><td class="num" data-label="After">9</td></tr>
+                <tr><th scope="row" data-label="Risk">R1 Pipes crack or leak</th><td data-label="Mitigation">Crush test to 1.1 MPa or 15 mm wall; shrinkage test and oversized moulds; geotextile joints; marked walkways</td><td class="num" data-label="Before">12</td><td class="num" data-label="After">8</td></tr>
+                <tr><th scope="row" data-label="Risk">R7 Growers don't adopt</th><td data-label="Mitigation">Pilot row that measures water saved; staged installation</td><td class="num" data-label="Before">12</td><td class="num" data-label="After">8</td></tr>
+                <tr><th scope="row" data-label="Risk">R3 Worker hurt</th><td data-label="Mitigation">Ground-level tank where possible, or anchored stand under 3 m; gloves for clay</td><td class="num" data-label="Before">10</td><td class="num" data-label="After">5</td></tr>
               </tbody>
             </table>
           </div>
@@ -576,7 +593,7 @@
   <footer class="site-footer">
     <div class="wrap site-footer__inner">
       <div><span class="label">Drawn by</span><div class="tb-value">Kai Toor</div></div>
-      <div><span class="label">Project</span><div class="tb-value">Seepwell, APSC 169 team of 5</div></div>
+      <div><span class="label">Project</span><div class="tb-value">Drawing 001: Seepwell, APSC 169 team of 5, fall 2026</div></div>
       <div><span class="label">Sheets</span><div class="tb-value"><a href="../index.html">About</a>, <a href="seepwell.html">Seepwell</a>, <a href="../reflection.html">Reflection</a></div></div>
       <div><span class="label">Rev</span><div class="tb-value">A, Dec 2026</div></div>
     </div>
