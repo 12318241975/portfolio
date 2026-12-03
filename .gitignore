@@ -1,0 +1,14 @@
+# Source material: never publish (reports contain teammates' personal info)
+media/
+answers.txt
+CLAUDE_CODE_BRIEF.md
+
+# Local tooling
+.claude/
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/config.local.json
+# Playwright CLI output (may contain credentials)
+.playwright-cli/
+.playwright/
