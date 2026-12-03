@@ -540,7 +540,7 @@ a {
 .facts .tb-value { margin-top: var(--s-1); }
 
 /* layout with sticky section index */
-.proj-layout { display: grid; grid-template-columns: 1fr; gap: 0 var(--s5); }
+.proj-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 var(--s5); }
 @media (min-width: 70rem) { .proj-layout { grid-template-columns: 12.5rem minmax(0, 1fr); } }
 .toc { display: none; }
 @media (min-width: 70rem) {
@@ -566,7 +566,7 @@ a {
 .psub { margin-top: var(--s5); }
 .psub > h3 { margin-bottom: var(--s2); display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
 
-.two { display: grid; gap: var(--s4); grid-template-columns: 1fr; align-items: start; }
+.two { display: grid; gap: var(--s4); grid-template-columns: minmax(0, 1fr); align-items: start; }
 @media (min-width: 56rem) { .two { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .two--wide-left { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); } }
 
 /* figures: caption is part of the design, never removed */
@@ -722,5 +722,5 @@ a {
 }
 
 /* stacked figure blocks (full-width diagrams) */
-.stack { display: grid; gap: var(--s4); }
+.stack { display: grid; gap: var(--s4); grid-template-columns: minmax(0, 1fr); }
 .fig img.crop43 { aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 60%; }
