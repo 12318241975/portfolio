@@ -325,3 +325,6 @@ Optional ceiling notes from the finish review, recorded so a future editor can p
 - **Don't** set labels in all caps or letterspace them into eyebrows above headings.
 - **Don't** use Water Blue outside diagrams of water.
 - **Don't** fill gaps with invented data, stock photos or placeholder people.
+
+### Navigation and the reflection link
+The top bar carries About, Projects and Contact only. The reflection belongs to the Seepwell project, so the Seepwell page ends with a "Next" block (steel label, h2 "Reflection", one line, solid button "Read my reflection") after the last section's hairline. The footer Page links still list About, Seepwell, Reflection.

@@ -75,7 +75,7 @@ All links are relative, so it works from any folder name.
 
 ### Seepwell tagline
 
-Current: "A simple subsurface watering system that keeps farms growing through drought." It appears in two places: under the title in `projects/seepwell.html` (`proj-hero__pitch`) and on the project card in `index.html`. Alternatives considered:
+Current: "A simple subsurface watering system that keeps farms growing through drought." It sits under the title in `projects/seepwell.html` (`proj-hero__pitch`). The project card in `index.html` has its own longer line: "A simple subsurface watering system to support farms during drought. Water seeps through buried clay pipes and is delivered right at the roots, fighting evaporation losses." Alternatives considered:
 
 - Simple subsurface watering for farms facing drought.
 - Watering crops from below the ground: a simple answer to drought on farms.
@@ -86,4 +86,4 @@ Current: "A simple subsurface watering system that keeps farms growing through d
 - The look is an engineering drawing: slate drawing film, graphite ink, drafting-blue lines, and markup red reserved for dimensions and for Kai's own work (the contribution panel).
 - The landing drawing "plots" itself on load. Visitors with reduced motion turned on see it finished straight away. Add `?static` to the URL to skip the animation.
 - Colours, fonts and spacing are CSS variables at the top of `css/style.css`.
-- After editing `css/style.css`, bump the version on the stylesheet link in all three pages (currently `style.css?v=8` and `main.js?v=4`; raise the number after each edit). Otherwise browsers that already visited may keep showing the old styles.
+- After editing `css/style.css`, bump the version on the stylesheet link in all three pages (currently `style.css?v=10` and `main.js?v=4`; raise the number after each edit). Otherwise browsers that already visited may keep showing the old styles.
