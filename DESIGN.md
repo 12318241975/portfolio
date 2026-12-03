@@ -152,11 +152,11 @@ components:
 
 **Creative North Star: "The Released Drawing"**
 
-The site is an engineering drawing that has been checked and issued. The landing is a full-viewport sheet with a zone-ticked border that plots its own line drawing of an RC aircraft, then fills in a title block carrying Kai's name. Below it, About is the sheet's notes, projects sit in a numbered drawing register, and a project page is one long sheet with numbered sections, numbered figures, a revision table and a contribution panel. Every device on the page is one a drafter would recognise: hairline rules, title-block cells, dimension lines with arrowheads, balloon numbers, revision triangles, a construction grid on the drawing field.
+The site is an engineering drawing that has been checked and issued. The landing is a full-viewport sheet with a zone-ticked border that plots its own line drawing of an RC aircraft, then fills in a title block carrying Kai's name. Below it, About is the sheet's notes, projects sit in a numbered drawing register, and a project page is one long sheet with numbered sections, numbered figures, a design-changes table and a contribution panel. Every device on the page is one a drafter would recognise: hairline rules, title-block cells, dimension lines with arrowheads, balloon numbers, a dimensioned plan view, a construction grid on the drawing field.
 
 Density is that of a reading document, not a dashboard: one serif reading column held to 66ch, generous section padding (7rem top on home sections), with drawing apparatus kept at the edges of the reading flow. The palette is cool slate and graphite with one ink colour for linework (drafting blue) and one for markup (red). Red is scarce on purpose: on any screen it marks a measurement, a leader, or something Kai did himself.
 
-Motion is one orchestrated moment per page and otherwise nothing. The landing plots stroke by stroke, then the title block rises in; the project page's only live behaviours are the revision-table highlight and the seepage diagram's soil toggle. With reduced motion, drawings appear complete.
+Motion is one orchestrated moment per page and otherwise nothing. The landing plots stroke by stroke, then the title block rises in; the project page's only live behaviours are the design-changes table highlight and the seepage diagram's soil toggle. With reduced motion, drawings appear complete.
 
 **Key Characteristics:**
 - Light slate film ground, graphite ink, square corners everywhere except balloon numbers.
@@ -173,8 +173,8 @@ A cool, low-chroma drawing-office palette: slate film and graphite carry everyth
 - **Drafting Blue** (drafting-blue): the drawing's linework. Plotted strokes of the landing aircraft, inline links, section numerals on the project page (01, 02...), the active entry in the project page's sticky section index (text plus a 2px left rule), comparison bar fills, text selection background.
 
 ### Secondary
-- **Markup Red** (markup-red): the checker's pen. At rest it appears only on dimension lines, arrowheads and dimension values; on leader callouts; and on Kai's own contribution marks (the outlined "My part / My work" marks and the contribution panel's border and check icons). In interaction it is the hover colour for links, nav links and buttons, the focus-visible outline (2px, 3px offset), the caret, and the highlight on the revision schematic. The pen dot that travels with the landing plot is also red.
-- **Red Wash** (red-wash): background of the active revision-table row, paired with the red part highlight on the schematic beside it.
+- **Markup Red** (markup-red): the checker's pen. At rest it appears only on dimension lines, arrowheads and dimension values; on leader callouts; and on the contribution panel's border and check icons. There are no inline "My part" tags: Kai removed them as clutter, so his role is stated once in the project hero ("My part: ...") and in full in the contribution panel. In interaction it is the hover colour for links, nav links and buttons, the focus-visible outline (2px, 3px offset), the caret, and the highlight on the design-changes schematic. The pen dot that travels with the landing plot is also red.
+- **Red Wash** (red-wash): background of the active design-changes table row, paired with the red part highlight on the schematic beside it.
 
 ### Tertiary
 - **Water Blue** (water): used only for water inside diagrams (seepage rings, moist-soil zone, water labels). Never UI.
@@ -227,7 +227,7 @@ A single centred wrap (72rem, with 1.5rem side gutters) holds every section. Rea
 
 The landing is one full-viewport sheet (100svh). Below 64rem the title block sits under the drawing field; from 64rem the title block becomes a 28rem right column aligned to the bottom, as on a real drawing. The field carries a 48px construction grid faded by a radial mask so it never competes with the drawing.
 
-The project page adds a sticky 12.5rem section index on the left from 70rem; below that it is hidden and the page reads as one column. Two-up figure rows (.two) start at 56rem; the revision table and its schematic go side by side at 60rem with the schematic sticky.
+The project page adds a sticky 12.5rem section index on the left from 70rem; below that it is hidden and the page reads as one column. Two-up figure rows (.two) start at 56rem; the design-changes table and its schematic go side by side at 60rem with the schematic sticky.
 
 Breakpoints in use: 34rem (phone adaptations), 40rem (nav collapses to a toggle; footer becomes 2 x 2), 52rem (register and contact go multi-column), 56rem, 60rem, 64rem (landing sheet layout), 70rem (section index).
 
@@ -263,9 +263,6 @@ Ink-bordered pair of buttons divided by a 1.5px rule; the pressed one fills ink 
 ### Chips (tags)
 - **Style:** sheet ground, 1px hard-rule border, Archivo 550 0.9375rem, square. Interests and skills lists only; not interactive.
 
-### "My part" mark
-Kai's contribution mark: outlined in 1.5px markup red, red Archivo 650 0.8125rem text, optional 16px check SVG, square, no fill. Sits inline after a heading, in a caption, or at the start of a paragraph. It is the only place a filled-in role claim appears, and it is always red.
-
 ### Contribution panel
 A full 1.5px markup-red border around a sheet panel (padding 2rem), list items with red stroked check icons. Never a coloured side stripe.
 
@@ -274,7 +271,7 @@ A full 1.5px markup-red border around a sheet panel (padding 2rem), list items w
 - **Caption:** always present. On project and reflection pages it opens with "Fig. N." in Archivo 700, then a descriptive sentence, then sources in steel. Estimates say "Estimate" in bold inside the caption.
 
 ### Tables
-Data tables, the skills spec table and the revision table share one form: Archivo, tabular figures, a 1.5px ink rule on top, hairline rows, steel label-sized headers, no zebra, no fills. Numbers right-align.
+Data tables, the skills spec table and the design-changes table share one form: Archivo, tabular figures, a 1.5px ink rule on top, hairline rows, steel label-sized headers, no zebra, no fills. Numbers right-align.
 
 ### Navigation
 - **Site nav:** a slim sticky strip (3.5rem) on translucent film with a hairline bottom. Name left in Archivo 750; links right in Archivo 550. The current page is an outlined cell (1px hard rule); hover turns text red. Below 40rem the links collapse behind an outlined "Menu" toggle into a full-width drop panel.
@@ -284,10 +281,10 @@ Data tables, the skills spec table and the revision table share one form: Archiv
 Projects listed as register rows, not cards: 1.5px ink rule on top, hard-rule dividers, a steel drawing number, a 16:9 thumbnail in a recessed well, title, label meta lines and a blue "open" link. The whole row is the hit area; hover scales the thumbnail to 1.025 over 500ms and turns the link red. New projects copy a row.
 
 ### Title block (signature)
-Grid of ink-ruled cells, each a steel label over an Archivo 600 value. Used on the landing (name, programme, heading for, sheet / rev / date, actions) and repeated as the site footer on every page (drawn by, course, sheets, rev).
+Grid of ink-ruled cells, each a steel label over an Archivo 600 value. Used on the landing (name, programme, heading for, page / date, actions). The site footer on every page is a single cell: "Page" over links to About, Seepwell and Reflection. Kai asked for no revision marks, course line or "drawn by" anywhere: they read as clutter.
 
-### Revision table (signature)
-Lettered revisions (A, B, C...) in outlined triangles. Hovering or focusing a row (rows are keyboard focusable) washes the row in red-wash and highlights the matching part on the adjacent schematic in markup red while other parts dim to 35%.
+### Design-changes table (signature)
+Numbered steps (1 to 6) in bold tabular figures; no revision letters or triangles. Hovering or focusing a row (rows are keyboard focusable) washes the row in red-wash and highlights the matching part on the adjacent schematic in markup red while other parts dim to 35%.
 
 ### Landing plot (signature motion)
 Every plotted path has pathLength 1 and draws via stroke-dashoffset (1100ms, ease-in-out), staggered in seven delay steps from 150ms to 2400ms; hidden and centre lines fade; dimensions, arrowheads and values follow; a red pen dot travels the path; the name wipes in, then title-block rows rise (6px, 500ms ease-out). The animation runs only when an inline head script adds `plot-ready` to the html element, which it skips for prefers-reduced-motion and for any URL containing `?static`. Without the class the drawing is simply complete.
@@ -298,7 +295,6 @@ Dashed hard-rule border, light hatching, steel Archivo text with an ink strong l
 ### Open opportunities (not shipped)
 Optional ceiling notes from the finish review, recorded so a future editor can pick them up. None of these exist in the build and none is a rule yet:
 - Carry the zone-ticked sheet frame down the whole project page, not just the landing.
-- Replace the "My part" marks with leader callouts drawn to the relevant element.
 - Add detail-bubble labels (circled detail references) on project photos.
 
 ## Do's and Don'ts

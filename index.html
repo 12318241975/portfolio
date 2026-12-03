@@ -37,10 +37,10 @@
         <!-- Plan view of an RC aircraft, plotted on load. Labels only, no
              dimension values: this is an illustration, not a real drawing. -->
         <svg class="plan" viewBox="0 0 1000 600" role="img" aria-labelledby="plan-title">
-          <title id="plan-title">Line drawing, plan view, of a small RC aircraft with labelled span, chord and length, the kind of plane Kai first built at 13</title>
+          <title id="plan-title">Line drawing, plan view, of a small RC aircraft: 1000 mm wingspan, 170 mm chord, 1250 mm overall length</title>
           <!-- centre lines -->
           <path class="ln ln--center" data-d="1" d="M130 300H860"/>
-          <path class="ln ln--center" data-d="2" d="M416 66V534"/>
+          <path class="ln ln--center" data-d="2" d="M416 24V576"/>
           <!-- fuselage -->
           <path class="ln" data-d="1" pathLength="1" d="M182 300C196 284 228 277 300 276L760 290L820 296V304L760 310L300 324C228 323 196 316 182 300Z"/>
           <!-- propeller + spinner -->
@@ -50,34 +50,34 @@
           <path class="ln ln--thin" data-d="3" pathLength="1" d="M232 280V320"/>
           <path class="ln ln--thin" data-d="3" pathLength="1" d="M292 300C292 290 312 286 336 286S380 290 380 300S360 314 336 314S292 310 292 300Z"/>
           <!-- wings -->
-          <path class="ln" data-d="2" pathLength="1" d="M374 277V84L458 90L468 279"/>
-          <path class="ln" data-d="3" pathLength="1" d="M374 323V516L458 510L468 321"/>
+          <path class="ln" data-d="2" pathLength="1" d="M374 277V40L458 46L468 279"/>
+          <path class="ln" data-d="3" pathLength="1" d="M374 323V560L458 554L468 321"/>
           <!-- aileron hinge lines -->
-          <path class="ln ln--hidden" data-d="4" d="M436 92L441 210M436 508L441 390"/>
+          <path class="ln ln--hidden" data-d="4" d="M436 48L441 210M436 552L441 390"/>
           <!-- tailplane -->
           <path class="ln" data-d="4" pathLength="1" d="M748 291L752 214L796 218L801 294"/>
           <path class="ln" data-d="4" pathLength="1" d="M748 309L752 386L796 382L801 306"/>
           <path class="ln ln--hidden" data-d="5" d="M781 220L783 380"/>
 
           <!-- dimensions: span -->
-          <path class="dim" data-d="5" pathLength="1" d="M462 84H556M472 516H556"/>
-          <path class="dim" data-d="5" pathLength="1" d="M544 96V504"/>
-          <path class="dim-arrow" data-d="5" d="M544 86l-5 14h10zM544 514l-5-14h10z"/>
-          <text data-d="6" x="556" y="196">span</text>
+          <path class="dim" data-d="5" pathLength="1" d="M462 40H556M462 560H556"/>
+          <path class="dim" data-d="5" pathLength="1" d="M544 52V548"/>
+          <path class="dim-arrow" data-d="5" d="M544 42l-5 14h10zM544 558l-5-14h10z"/>
+          <text data-d="6" x="556" y="196">1000 mm</text>
           <!-- chord -->
-          <path class="dim" data-d="6" pathLength="1" d="M374 78V48M458 84V48"/>
-          <path class="dim" data-d="6" pathLength="1" d="M386 58H446"/>
-          <path class="dim-arrow" data-d="6" d="M376 58l14-5v10zM456 58l-14-5v10z"/>
-          <text data-d="6" x="396" y="40">chord</text>
+          <path class="dim" data-d="6" pathLength="1" d="M374 34V8M458 40V8"/>
+          <path class="dim" data-d="6" pathLength="1" d="M386 18H446"/>
+          <path class="dim-arrow" data-d="6" d="M376 18l14-5v10zM456 18l-14-5v10z"/>
+          <text data-d="6" x="470" y="23">170 mm</text>
           <!-- overall length -->
-          <path class="dim" data-d="6" pathLength="1" d="M168 372V572M820 312V572"/>
-          <path class="dim" data-d="6" pathLength="1" d="M180 560H808"/>
-          <path class="dim-arrow" data-d="6" d="M170 560l14-5v10zM818 560l-14-5v10z"/>
-          <text data-d="7" x="440" y="550">overall length</text>
+          <path class="dim" data-d="6" pathLength="1" d="M168 372V594M820 312V594"/>
+          <path class="dim" data-d="6" pathLength="1" d="M180 584H808"/>
+          <path class="dim-arrow" data-d="6" d="M170 584l14-5v10zM818 584l-14-5v10z"/>
+          <text data-d="7" x="580" y="576">1250 mm</text>
           <!-- leader callout -->
           <path class="dim" data-d="7" pathLength="1" d="M318 290L262 150H118"/>
           <circle class="dim-arrow" data-d="7" cx="318" cy="290" r="3.5"/>
-          <text data-d="7" x="118" y="140">Where it started: an RC plane, age 13</text>
+          <text data-d="7" x="118" y="140">Where it started</text>
 
           <!-- plotter pen (decorative) -->
           <circle class="pen" r="4" style="offset-path: path('M182 300C196 284 228 277 300 276L760 290L820 296V304L760 310L300 324C228 323 196 316 182 300Z');"/>
@@ -104,8 +104,7 @@
           <span class="tb-value">Mechanical or aerospace: aircraft, drones, cars</span>
         </div>
         <div class="tb-meta tb-reveal">
-          <div><span class="label">Sheet</span><span class="tb-value">1 of 3</span></div>
-          <div><span class="label">Rev</span><span class="tb-value">A</span></div>
+          <div><span class="label">Page</span><span class="tb-value">1 of 3</span></div>
           <div><span class="label">Date</span><span class="tb-value">Dec 2026</span></div>
         </div>
         <div class="tb-actions tb-reveal">
@@ -245,10 +244,7 @@
 
   <footer class="site-footer">
     <div class="wrap site-footer__inner">
-      <div><span class="label">Drawn by</span><div class="tb-value">Kai Toor</div></div>
-      <div><span class="label">Course</span><div class="tb-value">APSC 169, UBC Okanagan</div></div>
-      <div><span class="label">Sheets</span><div class="tb-value"><a href="index.html">About</a>, <a href="projects/seepwell.html">Seepwell</a>, <a href="reflection.html">Reflection</a></div></div>
-      <div><span class="label">Rev</span><div class="tb-value">A, Dec 2026</div></div>
+      <div><span class="label">Page</span><div class="tb-value"><a href="index.html">About</a>, <a href="projects/seepwell.html">Seepwell</a>, <a href="reflection.html">Reflection</a></div></div>
     </div>
   </footer>
 
