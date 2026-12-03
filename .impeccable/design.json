@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T03:44:44+00:00",
+  "title": "Design System: Kai Toor ePortfolio",
+  "extensions": {
+    "colorMeta": {
+      "film": {
+        "role": "neutral",
+        "displayName": "Slate Drawing Film",
+        "canonical": "#e8ecf0",
+        "oklch": "oklch(94.1% 0.007 247.9)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#404244",
+          "#5e6265",
+          "#7f8386",
+          "#a3a5a8",
+          "#c7c9cb",
+          "#edeef0"
+        ]
+      },
+      "film-recessed": {
+        "role": "neutral",
+        "displayName": "Recessed Film",
+        "canonical": "#dde3e9",
+        "oklch": "oklch(91.3% 0.010 247.9)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#232527",
+          "#3f4246",
+          "#5d6266",
+          "#7e8388",
+          "#a2a5a9",
+          "#c7c9cc",
+          "#edeff0"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Lifted Sheet",
+        "canonical": "#f4f6f8",
+        "oklch": "oklch(97.2% 0.003 247.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242526",
+          "#414243",
+          "#606163",
+          "#818284",
+          "#a4a5a6",
+          "#c8c9ca",
+          "#eeeeef"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule Grey",
+        "canonical": "#c5ced8",
+        "oklch": "oklch(84.7% 0.017 250.9)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#222529",
+          "#3d4348",
+          "#5b626a",
+          "#7c838b",
+          "#a0a6ac",
+          "#c5cace",
+          "#eceff1"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Hard Rule",
+        "canonical": "#93a1b0",
+        "oklch": "oklch(70.3% 0.027 250.1)",
+        "tonalRamp": [
+          "#090b0e",
+          "#20262b",
+          "#3b434c",
+          "#57636f",
+          "#788491",
+          "#9da6b1",
+          "#c3cad2",
+          "#ebeff3"
+        ]
+      },
+      "steel": {
+        "role": "neutral",
+        "displayName": "Steel",
+        "canonical": "#556677",
+        "oklch": "oklch(50.3% 0.034 248.5)",
+        "tonalRamp": [
+          "#080c0f",
+          "#1f262d",
+          "#38434e",
+          "#546372",
+          "#748494",
+          "#9aa7b3",
+          "#c1cad4",
+          "#eaeff5"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Graphite Ink",
+        "canonical": "#1c2733",
+        "oklch": "oklch(26.8% 0.027 251.0)",
+        "tonalRamp": [
+          "#090b0e",
+          "#20262b",
+          "#3b434c",
+          "#57636f",
+          "#788491",
+          "#9da6b1",
+          "#c3cad2",
+          "#ebeff3"
+        ]
+      },
+      "drafting-blue": {
+        "role": "primary",
+        "displayName": "Drafting Blue",
+        "canonical": "#1d4f91",
+        "oklch": "oklch(43.1% 0.121 256.8)",
+        "tonalRamp": [
+          "#030b19",
+          "#112541",
+          "#23426e",
+          "#36629e",
+          "#5684c3",
+          "#83a7d9",
+          "#b1cbef",
+          "#e1f0ff"
+        ]
+      },
+      "water": {
+        "role": "tertiary",
+        "displayName": "Water Blue",
+        "canonical": "#3a7fc1",
+        "oklch": "oklch(58.3% 0.123 249.9)",
+        "tonalRamp": [
+          "#020c19",
+          "#0b2640",
+          "#18446d",
+          "#27649d",
+          "#4a86c2",
+          "#7ca9d9",
+          "#adcdef",
+          "#def1ff"
+        ]
+      },
+      "markup-red": {
+        "role": "secondary",
+        "displayName": "Markup Red",
+        "canonical": "#b3302a",
+        "oklch": "oklch(51.1% 0.169 27.5)",
+        "tonalRamp": [
+          "#1b0302",
+          "#45100d",
+          "#73211c",
+          "#a6342d",
+          "#cd584d",
+          "#e5887c",
+          "#fab5ac",
+          "#ffe4de"
+        ]
+      },
+      "red-wash": {
+        "role": "secondary",
+        "displayName": "Red Wash",
+        "canonical": "#f3dcd9",
+        "oklch": "oklch(91.2% 0.026 26.5)",
+        "tonalRamp": [
+          "#0e0a0a",
+          "#2b2322",
+          "#4b3f3d",
+          "#6e5c5a",
+          "#907d7b",
+          "#b0a19f",
+          "#d1c6c5",
+          "#f3edec"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Kai's name in the landing title block only; 118% width; wipes in on load."
+      },
+      "display-project": {
+        "displayName": "Display, project",
+        "purpose": "h1 of project and reflection pages; 118% width."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Home section h2s and the contact line; 118% width."
+      },
+      "headline-section": {
+        "displayName": "Headline, section",
+        "purpose": "Project section h2s beside a blue numeral; reflection h2s; register titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "h3 sub-sections, normal width."
+      },
+      "title-small": {
+        "displayName": "Title small",
+        "purpose": "h4."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, max 66ch."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Bio lead and project pitch."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Figcaptions; 'Fig. N.' number set in Archivo 700, sources in steel."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Sentence-case cell names, table headers, meta lines, legends. Never all caps."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Tables, bars and the risk matrix, tabular figures."
+      }
+    },
+    "shadows": [
+      {
+        "name": "paper-lift",
+        "value": "0 0 0 clamp(6px, 1vw, 12px) var(--film), 0 18px 40px -24px rgba(28, 39, 51, 0.45)",
+        "purpose": "Landing sheet only: film spread between border and outline, plus a soft lift off the film."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Entrances, button press, title-block rise, name wipe, thumbnail scale."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.77, 0, 0.175, 1)",
+        "purpose": "Plotter stroke draw and pen travel."
+      },
+      {
+        "name": "state-fast",
+        "value": "140ms / 160ms",
+        "purpose": "Button press (140ms) and colour/background state changes (160ms)."
+      },
+      {
+        "name": "plot-stroke",
+        "value": "1100ms, 7 delay steps 150ms to 2400ms",
+        "purpose": "Landing draw-on via stroke-dashoffset on pathLength=1 paths; gated by html.plot-ready."
+      },
+      {
+        "name": "name-wipe",
+        "value": "900ms ease-out, 300ms delay",
+        "purpose": "clip-path wipe of Kai's name in the title block."
+      },
+      {
+        "name": "title-rise",
+        "value": "500ms ease-out, 6px, 2200ms to 2520ms",
+        "purpose": "Title-block rows rise in after the plot."
+      },
+      {
+        "name": "seep-ring",
+        "value": "3.2s ease-out infinite, 3 rings offset 1.07s",
+        "purpose": "Seepage diagram in dry state; paused off-screen; static rings under reduced motion."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce or ?static",
+        "purpose": "No plot-ready class; drawings appear complete; all durations collapse to 1ms."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "34rem"
+      },
+      {
+        "name": "nav-collapse",
+        "value": "40rem"
+      },
+      {
+        "name": "register",
+        "value": "52rem"
+      },
+      {
+        "name": "two-up",
+        "value": "56rem"
+      },
+      {
+        "name": "revision-side",
+        "value": "60rem"
+      },
+      {
+        "name": "landing-sheet",
+        "value": "64rem"
+      },
+      {
+        "name": "section-index",
+        "value": "70rem"
+      },
+      {
+        "name": "bars-stack-container",
+        "value": "30rem (container query)"
+      }
+    ],
+    "openOpportunities": [
+      "Zone-ticked sheet frame carried down the whole project page.",
+      "Leader-callout role marks in place of the outlined 'My part' marks.",
+      "Detail-bubble labels on project photos."
+    ]
+  },
+  "components": [
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Default drawing-cell action; outlined, square.",
+      "html": "<a class=\"ds-btn\" href=\"#\">View projects</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:0.75rem 1.5rem;font:650 0.9375rem/1.2 var(--font-display,'Archivo',sans-serif);letter-spacing:0.005em;text-decoration:none;border:1.5px solid var(--ink,#1c2733);color:var(--ink,#1c2733);background:transparent;cursor:pointer;transition:transform 140ms cubic-bezier(0.23,1,0.32,1),background-color 160ms ease,color 160ms ease,border-color 160ms ease}.ds-btn:hover{border-color:var(--red,#b3302a);color:var(--red,#b3302a)}.ds-btn:active{transform:scale(0.97)}.ds-btn:focus-visible{outline:2px solid var(--red,#b3302a);outline-offset:3px}"
+    },
+    {
+      "name": "Solid Button",
+      "kind": "button",
+      "refersTo": "button-solid",
+      "description": "Primary action in a group; ink fill, red on hover.",
+      "html": "<a class=\"ds-btn-solid\" href=\"#\">Read about me</a>",
+      "css": ".ds-btn-solid{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:0.75rem 1.5rem;font:650 0.9375rem/1.2 var(--font-display,'Archivo',sans-serif);text-decoration:none;border:1.5px solid var(--ink,#1c2733);background:var(--ink,#1c2733);color:var(--sheet,#f4f6f8);transition:transform 140ms cubic-bezier(0.23,1,0.32,1),background-color 160ms ease,border-color 160ms ease}.ds-btn-solid:hover{background:var(--red,#b3302a);border-color:var(--red,#b3302a)}.ds-btn-solid:active{transform:scale(0.97)}.ds-btn-solid:focus-visible{outline:2px solid var(--red,#b3302a);outline-offset:3px}"
+    },
+    {
+      "name": "Site Nav",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Slim sticky drawing-index strip; current page is an outlined cell.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-name\" href=\"#\">Kai Toor</a><ul><li><a href=\"#\" aria-current=\"page\">About</a></li><li><a href=\"#\">Seepwell</a></li><li><a href=\"#\">Reflection</a></li><li><a href=\"#\">Contact</a></li></ul></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:3.5rem;padding:0 1.5rem;background:color-mix(in srgb,var(--film,#e8ecf0) 92%,transparent);border-bottom:1px solid var(--rule,#c5ced8)}.ds-nav-name{font:750 1.0625rem var(--font-display,'Archivo',sans-serif);letter-spacing:-0.01em;color:var(--ink,#1c2733);text-decoration:none}.ds-nav ul{display:flex;gap:0.75rem;list-style:none;margin:0;padding:0}.ds-nav ul a{display:block;font:550 0.9375rem var(--font-display,'Archivo',sans-serif);color:var(--ink,#1c2733);text-decoration:none;padding:0.5rem 0.75rem;border:1px solid transparent;transition:color 160ms ease}.ds-nav ul a[aria-current=page]{border-color:var(--rule-strong,#93a1b0)}.ds-nav ul a:hover{color:var(--red,#b3302a)}.ds-nav a:focus-visible{outline:2px solid var(--red,#b3302a);outline-offset:3px}"
+    },
+    {
+      "name": "My Part Mark",
+      "kind": "chip",
+      "refersTo": "mine-mark",
+      "description": "Kai's own-contribution mark; always outlined markup red.",
+      "html": "<span class=\"ds-mine\"><svg viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M3 8.5l3.2 3L13 4.5\"/></svg>My work</span>",
+      "css": ".ds-mine{display:inline-flex;align-items:center;gap:0.35em;font:650 0.8125rem/1 var(--font-display,'Archivo',sans-serif);color:var(--red,#b3302a);border:1.5px solid var(--red,#b3302a);padding:0.3em 0.55em 0.32em;white-space:nowrap}.ds-mine svg{width:0.9em;height:0.9em}"
+    },
+    {
+      "name": "Tag",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Non-interactive skill or interest tag.",
+      "html": "<ul class=\"ds-tags\"><li>Onshape</li><li>RC aircraft</li><li>Blender</li></ul>",
+      "css": ".ds-tags{display:flex;flex-wrap:wrap;gap:0.5rem;list-style:none;padding:0;margin:0}.ds-tags li{font:550 0.9375rem/1 var(--font-display,'Archivo',sans-serif);padding:0.5em 0.75em;border:1px solid var(--rule-strong,#93a1b0);background:var(--sheet,#f4f6f8);color:var(--ink,#1c2733)}"
+    },
+    {
+      "name": "Captioned Figure",
+      "kind": "card",
+      "refersTo": "figure-frame",
+      "description": "Framed figure with its required numbered caption.",
+      "html": "<figure class=\"ds-fig\"><div class=\"ds-fig-frame\"><svg viewBox=\"0 0 200 80\" width=\"100%\"><path d=\"M20 60H180M20 60V20H120L180 60\" fill=\"none\" stroke=\"#1d4f91\" stroke-width=\"2\"/><path d=\"M20 72H180\" stroke=\"#b3302a\" stroke-width=\"1.2\"/><text x=\"100\" y=\"70\" font-size=\"9\" fill=\"#b3302a\" text-anchor=\"middle\">160 mm</text></svg></div><figcaption><b>Fig. 4.</b> Side view of the pipe run, dimensioned. <span class=\"src\">Report 3.</span></figcaption></figure>",
+      "css": ".ds-fig{margin:0}.ds-fig-frame{background:var(--sheet,#f4f6f8);border:1px solid var(--rule-strong,#93a1b0);padding:1.5rem}.ds-fig figcaption{margin-top:0.75rem;font:400 0.9375rem/1.5 var(--font-body,'Source Serif 4',serif);color:var(--ink,#1c2733);max-width:62ch}.ds-fig figcaption b{font-family:var(--font-display,'Archivo',sans-serif);font-weight:700;margin-right:0.35em}.ds-fig .src{color:var(--steel,#556677)}"
+    },
+    {
+      "name": "Contribution Panel",
+      "kind": "card",
+      "refersTo": "contribution-panel",
+      "description": "Full red border panel listing Kai's own work; never a side stripe.",
+      "html": "<div class=\"ds-contrib\"><h3>What I did</h3><ul><li><svg viewBox=\"0 0 16 16\" fill=\"none\" stroke-width=\"2\"><path d=\"M3 8.5l3.2 3L13 4.5\"/></svg><span><b>CAD model.</b> Modelled the full system in Onshape.</span></li></ul></div>",
+      "css": ".ds-contrib{border:1.5px solid var(--red,#b3302a);background:var(--sheet,#f4f6f8);padding:2rem;display:grid;gap:1.5rem}.ds-contrib h3{margin:0;font:700 1.5625rem/1.1 var(--font-display,'Archivo',sans-serif);letter-spacing:-0.01em}.ds-contrib ul{margin:0;padding:0;list-style:none;display:grid;gap:1rem}.ds-contrib li{display:grid;grid-template-columns:1.4rem 1fr;gap:0.75rem;font-family:var(--font-body,'Source Serif 4',serif)}.ds-contrib li svg{width:1.1rem;height:1.1rem;margin-top:0.3rem;stroke:var(--red,#b3302a)}.ds-contrib li b{font-family:var(--font-display,'Archivo',sans-serif);font-weight:700}"
+    },
+    {
+      "name": "TODO Placeholder",
+      "kind": "custom",
+      "refersTo": "todo-placeholder",
+      "description": "Honest hatched placeholder for content still to come.",
+      "html": "<div class=\"ds-todo\"><strong>Headshot coming soon</strong>Kai will add a photo here</div>",
+      "css": ".ds-todo{border:1.5px dashed var(--rule-strong,#93a1b0);background:repeating-linear-gradient(-45deg,transparent 0 10px,rgba(85,102,119,0.06) 10px 11px);color:var(--steel,#556677);font:0.875rem var(--font-display,'Archivo',sans-serif);padding:1.5rem;display:grid;place-items:center;text-align:center;gap:0.5rem}.ds-todo strong{color:var(--ink,#1c2733);font-weight:650}"
+    },
+    {
+      "name": "Revision Table",
+      "kind": "custom",
+      "refersTo": "revision-row-active",
+      "description": "Lettered revisions in triangles; hovered or focused row washes red and lights its part on the schematic.",
+      "html": "<table class=\"ds-rev\"><thead><tr><th>Rev</th><th>Stage</th><th>Change</th></tr></thead><tbody><tr tabindex=\"0\"><td><span class=\"ds-rev-letter\">B</span></td><td><strong>Prototype 1</strong></td><td>Set bore 75 mm, wall 12 mm.</td></tr><tr tabindex=\"0\"><td><span class=\"ds-rev-letter\">C</span></td><td><strong>Prototype 2</strong></td><td>Made the sleeve joint physical.</td></tr></tbody></table>",
+      "css": ".ds-rev{width:100%;border-collapse:collapse;font:0.9375rem var(--font-display,'Archivo',sans-serif);border-top:1.5px solid var(--ink,#1c2733)}.ds-rev th,.ds-rev td{text-align:left;vertical-align:top;padding:0.75rem 1rem 0.75rem 0;border-bottom:1px solid var(--rule,#c5ced8)}.ds-rev thead th{color:var(--steel,#556677);font-weight:550;font-size:0.875rem}.ds-rev tbody tr{transition:background-color 160ms ease;outline-offset:-2px}.ds-rev tbody tr:hover,.ds-rev tbody tr:focus-visible{background:var(--red-wash,#f3dcd9)}.ds-rev tbody tr:focus-visible{outline:2px solid var(--red,#b3302a)}.ds-rev-letter{display:inline-grid;place-items:end center;width:2rem;height:1.8rem;padding-bottom:0.2rem;font-weight:700;font-size:0.8125rem;background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 28'%3E%3Cpath d='M16 1.5L30.5 26.5H1.5Z' fill='none' stroke='%231c2733' stroke-width='1.6'/%3E%3C/svg%3E\") center/contain no-repeat}"
+    },
+    {
+      "name": "Drawing Register Row",
+      "kind": "card",
+      "refersTo": "",
+      "description": "Project listed as a numbered register row; the whole row is the link.",
+      "html": "<div class=\"ds-register\"><a class=\"ds-reg-row\" href=\"#\"><span class=\"ds-reg-no\">001</span><span class=\"ds-reg-body\"><span class=\"ds-reg-title\">Seepwell</span><span class=\"ds-reg-meta\">APSC 169 team design project, 2026</span><span class=\"ds-reg-cta\">Open drawing</span></span></a></div>",
+      "css": ".ds-register{border-top:1.5px solid var(--ink,#1c2733)}.ds-reg-row{display:grid;grid-template-columns:5rem 1fr;gap:1.5rem;padding-block:2rem;border-bottom:1px solid var(--rule-strong,#93a1b0);color:var(--ink,#1c2733);text-decoration:none}.ds-reg-no{font:700 1.25rem/1 var(--font-display,'Archivo',sans-serif);color:var(--steel,#556677)}.ds-reg-body{display:grid;gap:0.5rem}.ds-reg-title{font:750 2rem/1.1 var(--font-display,'Archivo',sans-serif);letter-spacing:-0.02em}.ds-reg-meta{font:500 0.875rem/1.3 var(--font-display,'Archivo',sans-serif);color:var(--steel,#556677)}.ds-reg-cta{font:650 0.9375rem var(--font-display,'Archivo',sans-serif);color:var(--blue,#1d4f91);margin-top:1rem;transition:color 160ms ease}.ds-reg-row:hover .ds-reg-cta{color:var(--red,#b3302a)}.ds-reg-row:focus-visible{outline:2px solid var(--red,#b3302a);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Released Drawing",
+    "overview": "The site is an engineering drawing that has been checked and issued. The landing is a full-viewport sheet with a zone-ticked border that plots its own line drawing of an RC aircraft, then fills in a title block carrying Kai's name. Below it, About is the sheet's notes, projects sit in a numbered drawing register, and a project page is one long sheet with numbered sections, numbered figures, a revision table and a contribution panel. Every device on the page is one a drafter would recognise: hairline rules, title-block cells, dimension lines with arrowheads, balloon numbers, revision triangles, a construction grid on the drawing field.\n\nDensity is that of a reading document, not a dashboard: one serif reading column held to 66ch, generous section padding (7rem top on home sections), with drawing apparatus kept at the edges of the reading flow. The palette is cool slate and graphite with one ink colour for linework (drafting blue) and one for markup (red). Red is scarce on purpose: on any screen it marks a measurement, a leader, or something Kai did himself.\n\nMotion is one orchestrated moment per page and otherwise nothing. The landing plots stroke by stroke, then the title block rises in; the project page's only live behaviours are the revision-table highlight and the seepage diagram's soil toggle. With reduced motion, drawings appear complete.",
+    "keyCharacteristics": [
+      "Light slate film ground, graphite ink, square corners everywhere except balloon numbers.",
+      "Archivo set expanded (118% width) for the big display lines; Archivo at normal width for every label, table and UI string; Source Serif 4 for reading.",
+      "Structure drawn with 1px and 1.5px rules in ink or rule grey; no cards, no rounded panels.",
+      "Drafting blue for linework, links and position state; markup red for dimensions, leaders, Kai's role marks and interaction marks.",
+      "Every figure is captioned; documentary figures carry a bold \"Fig. N.\" number."
+    ],
+    "rules": [
+      {
+        "name": "The Checker's Pen Rule",
+        "body": "Markup red at rest means one of two things: a measurement (dimension, leader, value) or Kai's own work. Section numerals, navigation state, category encodings and decoration never use it. If a new red element is neither a measurement nor Kai's, it is blue, steel or ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Water Is Water Rule",
+        "body": "Water Blue is for water in diagrams only. Links and linework are Drafting Blue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stretched Title Rule",
+        "body": "Only h1, h2 and the contact line are set at 118% width. h3 and below, labels and UI stay at normal width. The expansion is what makes a heading read as drawing lettering; spreading it to small text makes it read as a poster.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence-Case Label Rule",
+        "body": "Labels are sentence case, never all caps, never letterspaced into an eyebrow. They name a cell or a column; they do not introduce a heading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Cache-Bust Rule",
+        "body": "Archivo font URLs (in @font-face and preload links) carry `?v=2`. Bump it whenever the font file changes, or returning visitors keep the old narrow-only cut and the 118% width silently fails.",
+        "section": "typography"
+      },
+      {
+        "name": "The Phone-Reads-Everything Rule",
+        "body": "At 34rem and below nothing is shrunk past legibility or pushed off-screen: SVG labels swap to short forms (long and short label pairs), Venn region labels become letters with a key list below, data tables marked as stackable become labelled blocks (each cell prefixed by its column name), risk-matrix headings abbreviate, SVG text is enlarged, and comparison bars stack by container query (30rem container) rather than viewport. New figures and tables must ship their phone form alongside the desktop one.",
+        "section": "layout"
+      },
+      {
+        "name": "The One Sheet Rule",
+        "body": "Only the landing sheet lifts off the film. Figures, panels, buttons and tables stay flat and are separated by rules.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do give every figure a caption, and give every project and reflection figure a bold \"Fig. N.\" number with a descriptive sentence. Captions are a graded requirement; no edit may remove one.",
+      "Do keep markup red to dimensions, leaders, Kai's own work marks and interaction states (hover, focus, active highlight).",
+      "Do use drafting blue for section numerals, the current-section rule in the index, links and linework.",
+      "Do set h1, h2 and the contact line in Archivo at 118% width, and bump the `?v=` query on Archivo URLs whenever the font file changes.",
+      "Do ship a phone form with every new figure or table: long and short SVG labels, a letter key for crowded diagrams, stackable labelled table rows, container-query bars.",
+      "Do label estimates as estimates in the figure or table where they appear.",
+      "Do mark missing content with the hatched TODO placeholder.",
+      "Do keep motion to one orchestrated moment per page, gated by `plot-ready` (or an equivalent class) so reduced motion and `?static` show the finished drawing.",
+      "Do separate content with 1px rule-grey hairlines and open tables and registers with a 1.5px ink rule."
+    ],
+    "donts": [
+      "Don't use markup red for section numbers, nav state, category colours or decoration.",
+      "Don't name teammates anywhere: not in captions, tables, alt text or metadata.",
+      "Don't round corners, add card shadows, or put content in floating cards; only the landing sheet lifts.",
+      "Don't draw a coloured side stripe on panels; the contribution panel gets a full red border.",
+      "Don't set labels in all caps or letterspace them into eyebrows above headings.",
+      "Don't use Water Blue outside diagrams of water.",
+      "Don't fill gaps with invented data, stock photos or placeholder people."
+    ]
+  }
+}

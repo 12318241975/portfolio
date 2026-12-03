@@ -63,19 +63,17 @@ All links are relative, so it works from any folder name.
 
 | Where | What |
 |---|---|
-| `index.html` title block | Tagline (Q3). Current text is a placeholder. |
 | `index.html` About | Headshot (Q10) |
 | `projects/seepwell.html` Results | Life-cycle / Report 5 takeaways (Q20) |
 | `reflection.html` | Video, plus What? / So what? / Now what? / Information gap notes (Q25, Q26) |
 
-### Tagline options
+### Seepwell tagline
 
-1. First-year engineer. Lifelong builder. *(current placeholder)*
-2. I build things to find out how they work.
-3. From balsa wings to buried pipe: learning engineering by building it.
-4. Curious since I could hold a screwdriver.
-5. Designing things that fly, drive and grow.
-6. Ask me how it works. Then I'll build one.
+Current: "A simple subsurface watering system that keeps farms growing through drought." It appears in two places: under the title in `projects/seepwell.html` (`proj-hero__pitch`) and on the project card in `index.html`. Alternatives considered:
+
+- Simple subsurface watering for farms facing drought.
+- Watering crops from below the ground: a simple answer to drought on farms.
+- Subsurface clay-pipe irrigation: a simple way to keep crops alive through drought.
 
 ## Notes on the design
 
