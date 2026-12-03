@@ -509,7 +509,7 @@ a {
   display: grid; gap: var(--s4);
   grid-template-columns: 1fr;
 }
-@media (min-width: 52rem) { .contact { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: end; } }
+@media (min-width: 52rem) { .contact { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; } }
 .contact__big { font: 750 var(--step-4)/1.05 var(--font-display); font-stretch: 118%; letter-spacing: -0.03em; }
 .contact__list { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--ink); }
 .contact__list li { display: grid; grid-template-columns: 7rem 1fr; gap: var(--s2); padding: var(--s1) 0; border-bottom: var(--hair); font-family: var(--font-display); }

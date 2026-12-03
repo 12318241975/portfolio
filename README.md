@@ -83,3 +83,4 @@ Current: "A simple subsurface watering system that keeps farms growing through d
 - The look is an engineering drawing: slate drawing film, graphite ink, drafting-blue lines, and markup red reserved for dimensions and for **Kai's own work** (the red "My part" tags).
 - The landing drawing "plots" itself on load. Visitors with reduced motion turned on see it finished straight away. Add `?static` to the URL to skip the animation.
 - Colours, fonts and spacing are CSS variables at the top of `css/style.css`.
+- After editing `css/style.css`, bump the version on the stylesheet link in all three pages (`style.css?v=3` to `?v=4`, and so on). Otherwise browsers that already visited may keep showing the old styles.
