@@ -7,7 +7,7 @@
   <meta name="description" content="Kai Toor, first-year Engineering student at UBC Okanagan. Hands-on builder heading for mechanical or aerospace engineering.">
   <meta name="theme-color" content="#e8ecf0">
   <link rel="preload" href="assets/fonts/archivo-latin.woff2?v=2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=10">
+  <link rel="stylesheet" href="css/style.css?v=14">
   <script>
     /* Plot the landing drawing on load (skipped for reduced motion). */
     if (!/static/.test(location.search) && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("plot-ready");
@@ -126,10 +126,7 @@
 
         <div class="notes__grid">
           <figure class="fig portrait">
-            <!-- TODO Q10: headshot. Save as assets/img/kai-headshot.webp (4:5, ~800px wide),
-                 then replace this .todo div with:
-                 <img src="assets/img/kai-headshot.webp" alt="Portrait of Kai Toor" width="800" height="1000"> -->
-            <div class="todo"><strong>Headshot coming soon</strong>Kai will add a photo here</div>
+            <img src="assets/img/kai-headshot.webp" alt="Portrait of Kai Toor in a suit, kneeling beside a dog" width="800" height="1000" decoding="async">
             <figcaption class="label">Kai Toor, Kelowna, 2026.</figcaption>
           </figure>
 
@@ -192,7 +189,7 @@
               <ul class="hobby-grid">
                 <li>
                   <button type="button" class="htile" popovertarget="hobby-skiing" aria-haspopup="dialog">
-                    <span class="htile__no">01</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__no">01</span><span class="htile__img"><img src="assets/img/hobby-skiing-cover.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
                     <span class="htile__label">Skiing</span>
                   </button>
                   <div popover id="hobby-skiing" class="hpop" role="dialog" aria-labelledby="hobby-skiing-t">
@@ -200,18 +197,21 @@
                       <h4 id="hobby-skiing-t">Skiing</h4>
                       <button type="button" class="hpop__close" popovertarget="hobby-skiing" popovertargetaction="hide">Close</button>
                     </div>
-                    <!-- TODO: photos for Skiing. Save as assets/img/hobby-skiing-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
                     <div class="hpop__gallery">
-                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__main"><img src="assets/img/hobby-skiing-1.webp" alt="Four skiers in helmets and goggles posing by a trail map at night" width="1170" height="1560" loading="lazy" decoding="async"></span>
+                      <div class="hpop__side hpop__side--l">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-skiing-2.webp" alt="Ski tips pointing across tracked powder below a cloudy alpine ridge" width="1800" height="1090" loading="lazy" decoding="async"></span>
+                      </div>
+                      <div class="hpop__side hpop__side--r">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-skiing-3.webp" alt="Looking down at skis in fresh powder between small snowy trees" width="1800" height="1050" loading="lazy" decoding="async"></span>
+                      </div>
                     </div>
-                    <p class="hpop__text">Time on the slopes in winter.</p>
+                    <p class="hpop__text">I learned to ski when I was 7 and have enjoyed spending time on the mountains ever since. I ski a lot with friends and family now and my favorite part is skiing off-piste.</p>
                   </div>
                 </li>
                 <li>
                   <button type="button" class="htile" popovertarget="hobby-hiking" aria-haspopup="dialog">
-                    <span class="htile__no">02</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__no">02</span><span class="htile__img"><img src="assets/img/hobby-hiking-cover.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
                     <span class="htile__label">Hiking</span>
                   </button>
                   <div popover id="hobby-hiking" class="hpop" role="dialog" aria-labelledby="hobby-hiking-t">
@@ -219,18 +219,22 @@
                       <h4 id="hobby-hiking-t">Hiking</h4>
                       <button type="button" class="hpop__close" popovertarget="hobby-hiking" popovertargetaction="hide">Close</button>
                     </div>
-                    <!-- TODO: photos for Hiking. Save as assets/img/hobby-hiking-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
                     <div class="hpop__gallery">
-                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__main"><img src="assets/img/hobby-hiking-1.webp" alt="A group on a rocky summit above a lake and misty mountains" width="1800" height="1350" loading="lazy" decoding="async"></span>
+                      <div class="hpop__side hpop__side--l">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-hiking-2.webp" alt="A forest trail through tall evergreens with peaks beyond" width="1800" height="1350" loading="lazy" decoding="async"></span>
+                        <span class="hpop__thumb"><img src="assets/img/hobby-hiking-4.webp" alt="A hazy view down a long inlet from a granite slab" width="1600" height="1200" loading="lazy" decoding="async"></span>
+                      </div>
+                      <div class="hpop__side hpop__side--r">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-hiking-3.webp" alt="Islands in a wide blue sound seen from a rocky lookout" width="1800" height="1350" loading="lazy" decoding="async"></span>
+                      </div>
                     </div>
-                    <p class="hpop__text">Trails, views and getting somewhere new on foot.</p>
+                    <p class="hpop__text">I used to go on hikes often with my family but only really got into it myself a couple years ago. I find it's a great way to get outside and being rewarded with a view is always nice.</p>
                   </div>
                 </li>
                 <li>
                   <button type="button" class="htile" popovertarget="hobby-photography" aria-haspopup="dialog">
-                    <span class="htile__no">03</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__no">03</span><span class="htile__img"><img src="assets/img/hobby-photography-cover.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
                     <span class="htile__label">Photography</span>
                   </button>
                   <div popover id="hobby-photography" class="hpop" role="dialog" aria-labelledby="hobby-photography-t">
@@ -238,13 +242,20 @@
                       <h4 id="hobby-photography-t">Photography</h4>
                       <button type="button" class="hpop__close" popovertarget="hobby-photography" popovertargetaction="hide">Close</button>
                     </div>
-                    <!-- TODO: photos for Photography. Save as assets/img/hobby-photography-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
                     <div class="hpop__gallery">
-                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__main"><img src="assets/img/hobby-photography-1.webp" alt="Sailboats at anchor on calm water at sunset" width="1800" height="1350" loading="lazy" decoding="async"></span>
+                      <div class="hpop__side hpop__side--l">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-photography-2.webp" alt="A city skyline at night reflected in still water" width="1800" height="1350" loading="lazy" decoding="async"></span>
+                        <span class="hpop__thumb"><img src="assets/img/hobby-photography-4.webp" alt="A white balcony against a pink sky, a low red sun over the sea" width="1350" height="1800" loading="lazy" decoding="async"></span>
+                        <span class="hpop__thumb"><img src="assets/img/hobby-photography-6.webp" alt="A lone white bench facing the sea under a cloudy sky" width="1452" height="1118" loading="lazy" decoding="async"></span>
+                      </div>
+                      <div class="hpop__side hpop__side--r">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-photography-3.webp" alt="Aerial view of a small rocky island in deep blue water" width="1800" height="1350" loading="lazy" decoding="async"></span>
+                        <span class="hpop__thumb"><img src="assets/img/hobby-photography-5.webp" alt="Aerial view of a downtown skyline beside a marina, mountains behind" width="1800" height="1350" loading="lazy" decoding="async"></span>
+                        <span class="hpop__thumb"><img src="assets/img/hobby-photography-7.webp" alt="Aerial view over a city at sunset, the horizon glowing orange" width="1800" height="1350" loading="lazy" decoding="async"></span>
+                      </div>
                     </div>
-                    <p class="hpop__text">Taking a camera along to the places I go.</p>
+                    <p class="hpop__text">Whenever I go somewhere nice, I usually bring my drone. I love capturing the views I see and getting a drone's perspective is always interesting. I've also learned some basic photo editing.</p>
                   </div>
                 </li>
               </ul>
@@ -254,7 +265,7 @@
               <ul class="hobby-grid hobby-grid--small">
                 <li>
                   <button type="button" class="htile" popovertarget="hobby-basketball" aria-haspopup="dialog">
-                    <span class="htile__no">04</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__no">04</span><span class="htile__img"><img src="assets/img/hobby-basketball-cover.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
                     <span class="htile__label">Basketball</span>
                   </button>
                   <div popover id="hobby-basketball" class="hpop" role="dialog" aria-labelledby="hobby-basketball-t">
@@ -262,18 +273,21 @@
                       <h4 id="hobby-basketball-t">Basketball</h4>
                       <button type="button" class="hpop__close" popovertarget="hobby-basketball" popovertargetaction="hide">Close</button>
                     </div>
-                    <!-- TODO: photos for Basketball. Save as assets/img/hobby-basketball-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
                     <div class="hpop__gallery">
-                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__main"><img src="assets/img/hobby-basketball-1.webp" alt="A pickup game on an outdoor court below the mountains" width="1800" height="1350" loading="lazy" decoding="async"></span>
+                      <div class="hpop__side hpop__side--l">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-basketball-2.webp" alt="A school basketball team photo in a gym" width="1182" height="886" loading="lazy" decoding="async"></span>
+                      </div>
+                      <div class="hpop__side hpop__side--r">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-basketball-3.webp" alt="A player in number 14 going up for a dunk" width="569" height="460" loading="lazy" decoding="async"></span>
+                      </div>
                     </div>
-                    <p class="hpop__text">A team sport, and a good way to switch off.</p>
+                    <p class="hpop__text">I played basketball all throughout high school and even though I don't play on a team anymore, I still enjoy going to the park and playing pickup with my friends.</p>
                   </div>
                 </li>
                 <li>
                   <button type="button" class="htile" popovertarget="hobby-cars" aria-haspopup="dialog">
-                    <span class="htile__no">05</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__no">05</span><span class="htile__img"><img src="assets/img/hobby-cars-cover.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
                     <span class="htile__label">Working on cars</span>
                   </button>
                   <div popover id="hobby-cars" class="hpop" role="dialog" aria-labelledby="hobby-cars-t">
@@ -281,18 +295,24 @@
                       <h4 id="hobby-cars-t">Working on cars</h4>
                       <button type="button" class="hpop__close" popovertarget="hobby-cars" popovertargetaction="hide">Close</button>
                     </div>
-                    <!-- TODO: photos for Working on cars. Save as assets/img/hobby-cars-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
                     <div class="hpop__gallery">
-                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__main"><img src="assets/img/hobby-cars-1.webp" alt="An engine bay with the valve cover off, showing the camshafts" width="1350" height="1800" loading="lazy" decoding="async"></span>
+                      <div class="hpop__side hpop__side--l">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-cars-2.webp" alt="A blue coupe with its headlights on in an empty lot at night" width="1800" height="1440" loading="lazy" decoding="async"></span>
+                        <span class="hpop__thumb"><img src="assets/img/hobby-cars-4.webp" alt="A red sedan at the curb with a tow truck behind it at dusk" width="1800" height="1350" loading="lazy" decoding="async"></span>
+                        <span class="hpop__thumb"><img src="assets/img/hobby-cars-6.webp" alt="A blue coupe parked alone under lights at night" width="1012" height="1800" loading="lazy" decoding="async"></span>
+                      </div>
+                      <div class="hpop__side hpop__side--r">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-cars-3.webp" alt="A car on stands with the front bumper off and a wheel removed" width="1350" height="1800" loading="lazy" decoding="async"></span>
+                        <span class="hpop__thumb"><img src="assets/img/hobby-cars-5.webp" alt="A blue front bumper on the floor with tools around it" width="1350" height="1800" loading="lazy" decoding="async"></span>
+                      </div>
                     </div>
-                    <p class="hpop__text">Diagnosing and fixing real machines, first with my grandpa, later with a friend.</p>
+                    <p class="hpop__text">Whenever something breaks on my car, I go to my grandpa's house and work on it with him. I've also vinyl wrapped my car with my dad, and tried flipping cars over the summer with a friend.</p>
                   </div>
                 </li>
                 <li>
                   <button type="button" class="htile" popovertarget="hobby-blender" aria-haspopup="dialog">
-                    <span class="htile__no">06</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__no">06</span><span class="htile__img"><img src="assets/img/hobby-blender-cover.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
                     <span class="htile__label">Blender animation</span>
                   </button>
                   <div popover id="hobby-blender" class="hpop" role="dialog" aria-labelledby="hobby-blender-t">
@@ -300,18 +320,23 @@
                       <h4 id="hobby-blender-t">Blender animation</h4>
                       <button type="button" class="hpop__close" popovertarget="hobby-blender" popovertargetaction="hide">Close</button>
                     </div>
-                    <!-- TODO: photos for Blender animation. Save as assets/img/hobby-blender-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
                     <div class="hpop__gallery">
-                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__main"><img src="assets/img/hobby-blender-1.webp" alt="A render of a sleek dark spaceship with glowing pink engine trails" width="1800" height="1013" loading="lazy" decoding="async"></span>
+                      <div class="hpop__side hpop__side--l">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-blender-2.webp" alt="A render of a large, detailed white spaceship" width="1800" height="1013" loading="lazy" decoding="async"></span>
+                        <span class="hpop__thumb"><img src="assets/img/hobby-blender-4.webp" alt="Rendered spaceships tracked into drone footage of a mountain valley" width="1800" height="1005" loading="lazy" decoding="async"></span>
+                      </div>
+                      <div class="hpop__side hpop__side--r">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-blender-3.webp" alt="A render of an endless maze of yellow-walled office rooms" width="640" height="480" loading="lazy" decoding="async"></span>
+                        <span class="hpop__thumb"><img src="assets/img/hobby-blender-5.webp" alt="The yellow maze rendered as grainy camcorder footage" width="1429" height="1036" loading="lazy" decoding="async"></span>
+                      </div>
                     </div>
-                    <p class="hpop__text">Modelling and rendering: the same skills behind the Seepwell visuals.</p>
+                    <p class="hpop__text">This was something I got into by chance a few years ago. I like creating 3D renders and have recently been getting into motion tracking videos and compositing VFX shots.</p>
                   </div>
                 </li>
                 <li>
                   <button type="button" class="htile" popovertarget="hobby-gamedev" aria-haspopup="dialog">
-                    <span class="htile__no">07</span><span class="htile__img"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                    <span class="htile__no">07</span><span class="htile__img"><img src="assets/img/hobby-gamedev-cover.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
                     <span class="htile__label">Game dev</span>
                   </button>
                   <div popover id="hobby-gamedev" class="hpop" role="dialog" aria-labelledby="hobby-gamedev-t">
@@ -319,30 +344,50 @@
                       <h4 id="hobby-gamedev-t">Game dev</h4>
                       <button type="button" class="hpop__close" popovertarget="hobby-gamedev" popovertargetaction="hide">Close</button>
                     </div>
-                    <!-- TODO: photos for Game dev. Save as assets/img/hobby-gamedev-1.webp, -2, -3 (4:3) and swap each .todo span for an <img> with alt text. -->
                     <div class="hpop__gallery">
-                      <span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
-                      <span class="hpop__thumb"><span class="todo"><strong>Photo coming soon</strong></span></span>
+                      <span class="hpop__main"><img src="assets/img/hobby-gamedev-1.webp" alt="A dark forest lit by a flashlight beam, from a first-person horror game" width="1800" height="1013" loading="lazy" decoding="async"></span>
+                      <div class="hpop__side hpop__side--l">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-gamedev-2.webp" alt="Title art for the game Tummas: a shadowy figure in a forest at night" width="714" height="714" loading="lazy" decoding="async"></span>
+                        <span class="hpop__thumb"><img src="assets/img/hobby-gamedev-4.webp" alt="An abandoned building at night, seen by flashlight" width="1800" height="838" loading="lazy" decoding="async"></span>
+                      </div>
+                      <div class="hpop__side hpop__side--r">
+                        <span class="hpop__thumb"><img src="assets/img/hobby-gamedev-3.webp" alt="A yellow cube sliding down a ramp, dinosaur shapes flying overhead" width="1800" height="1013" loading="lazy" decoding="async"></span>
+                        <span class="hpop__thumb"><img src="assets/img/hobby-gamedev-5.webp" alt="Someone playtesting a game on a laptop, a swirl of colour on the screen" width="1206" height="907" loading="lazy" decoding="async"></span>
+                      </div>
                     </div>
-                    <p class="hpop__text">Making games, where code and design meet.</p>
+                    <p class="hpop__text">I learned to code on Scratch and used to make games there. Eventually I moved on to Unity and ended up with 2 finished games and about 50 half-finished projects. I learned a lot though and recently tried making a game with Godot, which is also where I learned how to use git.</p>
                   </div>
                 </li>
               </ul>
             </div>
                       <div class="hobby-group adv-group">
                         <span class="label hobby-group__label">Adventures</span>
-                        <!-- TODO: adventure photos. For each adventure NN: save assets/img/adventure-NN.webp, swap both .todo spans
-                             (strip tile + popover) for <img> with alt text, and fill in the place (h4) and date (.hpop__date).
-                             Copy a button + popover pair to add one. -->
+                        <!-- Adventures: assets/img/adventure-NN.webp (1800px) and -sm.webp (360px tall), metadata stripped.
+                             To add one, copy a button + popover pair and give it the next number. -->
                         <div class="adv" data-adv-strip data-base="26">
                           <div class="adv__viewport">
                             <div class="adv__track">
                               <div class="adv__set">
-                                <button type="button" class="adv__item" popovertarget="adv-01" aria-haspopup="dialog" aria-labelledby="adv-01-t adv-01-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
-                                <button type="button" class="adv__item" popovertarget="adv-02" aria-haspopup="dialog" aria-labelledby="adv-02-t adv-02-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
-                                <button type="button" class="adv__item" popovertarget="adv-03" aria-haspopup="dialog" aria-labelledby="adv-03-t adv-03-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
-                                <button type="button" class="adv__item" popovertarget="adv-04" aria-haspopup="dialog" aria-labelledby="adv-04-t adv-04-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-01" aria-haspopup="dialog" aria-labelledby="adv-01-t adv-01-d"><span class="adv__img"><img src="assets/img/adventure-01-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-02" aria-haspopup="dialog" aria-labelledby="adv-02-t adv-02-d"><span class="adv__img"><img src="assets/img/adventure-02-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-03" aria-haspopup="dialog" aria-labelledby="adv-03-t adv-03-d"><span class="adv__img"><img src="assets/img/adventure-03-sm.webp" alt="" width="270" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-04" aria-haspopup="dialog" aria-labelledby="adv-04-t adv-04-d"><span class="adv__img"><img src="assets/img/adventure-04-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-05" aria-haspopup="dialog" aria-labelledby="adv-05-t adv-05-d"><span class="adv__img"><img src="assets/img/adventure-05-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-06" aria-haspopup="dialog" aria-labelledby="adv-06-t adv-06-d"><span class="adv__img"><img src="assets/img/adventure-06-sm.webp" alt="" width="270" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-07" aria-haspopup="dialog" aria-labelledby="adv-07-t adv-07-d"><span class="adv__img"><img src="assets/img/adventure-07-sm.webp" alt="" width="601" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-08" aria-haspopup="dialog" aria-labelledby="adv-08-t adv-08-d"><span class="adv__img"><img src="assets/img/adventure-08-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-09" aria-haspopup="dialog" aria-labelledby="adv-09-t adv-09-d"><span class="adv__img"><img src="assets/img/adventure-09-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-10" aria-haspopup="dialog" aria-labelledby="adv-10-t adv-10-d"><span class="adv__img"><img src="assets/img/adventure-10-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-11" aria-haspopup="dialog" aria-labelledby="adv-11-t adv-11-d"><span class="adv__img"><img src="assets/img/adventure-11-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-12" aria-haspopup="dialog" aria-labelledby="adv-12-t adv-12-d"><span class="adv__img"><img src="assets/img/adventure-12-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-13" aria-haspopup="dialog" aria-labelledby="adv-13-t adv-13-d"><span class="adv__img"><img src="assets/img/adventure-13-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-14" aria-haspopup="dialog" aria-labelledby="adv-14-t adv-14-d"><span class="adv__img"><img src="assets/img/adventure-14-sm.webp" alt="" width="270" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-15" aria-haspopup="dialog" aria-labelledby="adv-15-t adv-15-d"><span class="adv__img"><img src="assets/img/adventure-15-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-16" aria-haspopup="dialog" aria-labelledby="adv-16-t adv-16-d"><span class="adv__img"><img src="assets/img/adventure-16-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-17" aria-haspopup="dialog" aria-labelledby="adv-17-t adv-17-d"><span class="adv__img"><img src="assets/img/adventure-17-sm.webp" alt="" width="270" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-18" aria-haspopup="dialog" aria-labelledby="adv-18-t adv-18-d"><span class="adv__img"><img src="assets/img/adventure-18-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-19" aria-haspopup="dialog" aria-labelledby="adv-19-t adv-19-d"><span class="adv__img"><img src="assets/img/adventure-19-sm.webp" alt="" width="270" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-20" aria-haspopup="dialog" aria-labelledby="adv-20-t adv-20-d"><span class="adv__img"><img src="assets/img/adventure-20-sm.webp" alt="" width="270" height="360" decoding="async"></span></button>
                               </div>
                             </div>
                           </div>
@@ -351,46 +396,165 @@
                           <div class="adv__viewport">
                             <div class="adv__track">
                               <div class="adv__set">
-                                <button type="button" class="adv__item" popovertarget="adv-05" aria-haspopup="dialog" aria-labelledby="adv-05-t adv-05-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
-                                <button type="button" class="adv__item" popovertarget="adv-06" aria-haspopup="dialog" aria-labelledby="adv-06-t adv-06-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
-                                <button type="button" class="adv__item" popovertarget="adv-07" aria-haspopup="dialog" aria-labelledby="adv-07-t adv-07-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
-                                <button type="button" class="adv__item" popovertarget="adv-08" aria-haspopup="dialog" aria-labelledby="adv-08-t adv-08-d"><span class="adv__img"><span class="todo"><strong>Photo coming soon</strong></span></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-21" aria-haspopup="dialog" aria-labelledby="adv-21-t adv-21-d"><span class="adv__img"><img src="assets/img/adventure-21-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-22" aria-haspopup="dialog" aria-labelledby="adv-22-t adv-22-d"><span class="adv__img"><img src="assets/img/adventure-22-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-23" aria-haspopup="dialog" aria-labelledby="adv-23-t adv-23-d"><span class="adv__img"><img src="assets/img/adventure-23-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-24" aria-haspopup="dialog" aria-labelledby="adv-24-t adv-24-d"><span class="adv__img"><img src="assets/img/adventure-24-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-25" aria-haspopup="dialog" aria-labelledby="adv-25-t adv-25-d"><span class="adv__img"><img src="assets/img/adventure-25-sm.webp" alt="" width="270" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-26" aria-haspopup="dialog" aria-labelledby="adv-26-t adv-26-d"><span class="adv__img"><img src="assets/img/adventure-26-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-27" aria-haspopup="dialog" aria-labelledby="adv-27-t adv-27-d"><span class="adv__img"><img src="assets/img/adventure-27-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-28" aria-haspopup="dialog" aria-labelledby="adv-28-t adv-28-d"><span class="adv__img"><img src="assets/img/adventure-28-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-29" aria-haspopup="dialog" aria-labelledby="adv-29-t adv-29-d"><span class="adv__img"><img src="assets/img/adventure-29-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-30" aria-haspopup="dialog" aria-labelledby="adv-30-t adv-30-d"><span class="adv__img"><img src="assets/img/adventure-30-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-31" aria-haspopup="dialog" aria-labelledby="adv-31-t adv-31-d"><span class="adv__img"><img src="assets/img/adventure-31-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-32" aria-haspopup="dialog" aria-labelledby="adv-32-t adv-32-d"><span class="adv__img"><img src="assets/img/adventure-32-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-33" aria-haspopup="dialog" aria-labelledby="adv-33-t adv-33-d"><span class="adv__img"><img src="assets/img/adventure-33-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-34" aria-haspopup="dialog" aria-labelledby="adv-34-t adv-34-d"><span class="adv__img"><img src="assets/img/adventure-34-sm.webp" alt="" width="480" height="360" decoding="async"></span></button>
+                                <button type="button" class="adv__item" popovertarget="adv-35" aria-haspopup="dialog" aria-labelledby="adv-35-t adv-35-d"><span class="adv__img"><img src="assets/img/adventure-35-sm.webp" alt="" width="270" height="360" decoding="async"></span></button>
                               </div>
                             </div>
                           </div>
                         </div>
-                          <div popover id="adv-01" class="hpop hpop--single" role="dialog" aria-labelledby="adv-01-t">
-                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-01-t">Location</h4><p class="hpop__date" id="adv-01-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-01" popovertargetaction="hide">Close</button></div>
-                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
-                          </div>
-                          <div popover id="adv-02" class="hpop hpop--single" role="dialog" aria-labelledby="adv-02-t">
-                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-02-t">Location</h4><p class="hpop__date" id="adv-02-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-02" popovertargetaction="hide">Close</button></div>
-                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
-                          </div>
-                          <div popover id="adv-03" class="hpop hpop--single" role="dialog" aria-labelledby="adv-03-t">
-                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-03-t">Location</h4><p class="hpop__date" id="adv-03-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-03" popovertargetaction="hide">Close</button></div>
-                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
-                          </div>
-                          <div popover id="adv-04" class="hpop hpop--single" role="dialog" aria-labelledby="adv-04-t">
-                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-04-t">Location</h4><p class="hpop__date" id="adv-04-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-04" popovertargetaction="hide">Close</button></div>
-                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
-                          </div>
-                          <div popover id="adv-05" class="hpop hpop--single" role="dialog" aria-labelledby="adv-05-t">
-                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-05-t">Location</h4><p class="hpop__date" id="adv-05-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-05" popovertargetaction="hide">Close</button></div>
-                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
-                          </div>
-                          <div popover id="adv-06" class="hpop hpop--single" role="dialog" aria-labelledby="adv-06-t">
-                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-06-t">Location</h4><p class="hpop__date" id="adv-06-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-06" popovertargetaction="hide">Close</button></div>
-                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
-                          </div>
-                          <div popover id="adv-07" class="hpop hpop--single" role="dialog" aria-labelledby="adv-07-t">
-                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-07-t">Location</h4><p class="hpop__date" id="adv-07-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-07" popovertargetaction="hide">Close</button></div>
-                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
-                          </div>
-                          <div popover id="adv-08" class="hpop hpop--single" role="dialog" aria-labelledby="adv-08-t">
-                            <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-08-t">Location</h4><p class="hpop__date" id="adv-08-d">Month Year</p></div><button type="button" class="hpop__close" popovertarget="adv-08" popovertargetaction="hide">Close</button></div>
-                            <div class="hpop__gallery"><span class="hpop__main"><span class="todo"><strong>Photo coming soon</strong></span></span></div>
-                          </div>
+                        <div popover id="adv-01" class="hpop hpop--single" role="dialog" aria-labelledby="adv-01-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-01-t">Lethbridge, Alberta</h4><p class="hpop__date" id="adv-01-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-01" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-01.webp" alt="Coulee hills under a deep blue night sky" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-02" class="hpop hpop--single" role="dialog" aria-labelledby="adv-02-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-02-t">Vancouver, BC</h4><p class="hpop__date" id="adv-02-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-02" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-02.webp" alt="Downtown Vancouver across the water at dusk, a freighter in front" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-03" class="hpop hpop--single" role="dialog" aria-labelledby="adv-03-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-03-t">Mount Seymour, BC</h4><p class="hpop__date" id="adv-03-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-03" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-03.webp" alt="A raven landing on lichen-covered rocks beside the Seymour summit sign" width="1350" height="1800" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-04" class="hpop hpop--single" role="dialog" aria-labelledby="adv-04-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-04-t">Alouette Lake, BC</h4><p class="hpop__date" id="adv-04-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-04" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-04.webp" alt="Rippled lake water below steep forested peaks" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-05" class="hpop hpop--single" role="dialog" aria-labelledby="adv-05-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-05-t">Ucluelet, BC</h4><p class="hpop__date" id="adv-05-d">2025</p></div><button type="button" class="hpop__close" popovertarget="adv-05" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-05.webp" alt="Aerial view of a calm inlet lined with forest and houses" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-06" class="hpop hpop--single" role="dialog" aria-labelledby="adv-06-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-06-t">Golden Ears, BC</h4><p class="hpop__date" id="adv-06-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-06" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-06.webp" alt="Rocky alpine ground above a valley lake under scattered clouds" width="1350" height="1800" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-07" class="hpop hpop--single" role="dialog" aria-labelledby="adv-07-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-07-t">West Vancouver, BC</h4><p class="hpop__date" id="adv-07-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-07" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-07.webp" alt="Downtown Vancouver and Stanley Park from above at sunset" width="1800" height="1078" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-08" class="hpop hpop--single" role="dialog" aria-labelledby="adv-08-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-08-t">Nakusp, BC</h4><p class="hpop__date" id="adv-08-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-08" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-08.webp" alt="Autumn larches on forested hills under a blue sky" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-09" class="hpop hpop--single" role="dialog" aria-labelledby="adv-09-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-09-t">Vancouver, BC</h4><p class="hpop__date" id="adv-09-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-09" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-09.webp" alt="City lights along the far shore, seen across a dark beach" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-10" class="hpop hpop--single" role="dialog" aria-labelledby="adv-10-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-10-t">Mount Seymour, BC</h4><p class="hpop__date" id="adv-10-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-10" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-10.webp" alt="Mount Baker rising above the Fraser Valley haze" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-11" class="hpop hpop--single" role="dialog" aria-labelledby="adv-11-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-11-t">Pemberton, BC</h4><p class="hpop__date" id="adv-11-d">2025</p></div><button type="button" class="hpop__close" popovertarget="adv-11" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-11.webp" alt="A lake with a wooden dock below mountains and clouds" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-12" class="hpop hpop--single" role="dialog" aria-labelledby="adv-12-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-12-t">Cody Caves, BC</h4><p class="hpop__date" id="adv-12-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-12" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-12.webp" alt="A group in caving suits and helmets inside a cave" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-13" class="hpop hpop--single" role="dialog" aria-labelledby="adv-13-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-13-t">Bowen Island, BC</h4><p class="hpop__date" id="adv-13-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-13" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-13.webp" alt="Islands and a distant city seen from a forested lookout" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-14" class="hpop hpop--single" role="dialog" aria-labelledby="adv-14-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-14-t">Golden Ears, BC</h4><p class="hpop__date" id="adv-14-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-14" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-14.webp" alt="The sun over rocky slopes and a small alpine pool" width="1350" height="1800" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-15" class="hpop hpop--single" role="dialog" aria-labelledby="adv-15-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-15-t">Kootenay Lake, BC</h4><p class="hpop__date" id="adv-15-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-15" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-15.webp" alt="The moon rising over a forested ridge at dusk" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-16" class="hpop hpop--single" role="dialog" aria-labelledby="adv-16-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-16-t">Howe Sound, BC</h4><p class="hpop__date" id="adv-16-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-16" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-16.webp" alt="Calm water below a forested mountain range" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-17" class="hpop hpop--single" role="dialog" aria-labelledby="adv-17-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-17-t">Alouette Lake, BC</h4><p class="hpop__date" id="adv-17-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-17" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-17.webp" alt="A paddle at the edge of a calm lake at dusk" width="1350" height="1800" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-18" class="hpop hpop--single" role="dialog" aria-labelledby="adv-18-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-18-t">Kootenays, BC</h4><p class="hpop__date" id="adv-18-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-18" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-18.webp" alt="Aerial view of a lake below a mountain ridge at dusk" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-19" class="hpop hpop--single" role="dialog" aria-labelledby="adv-19-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-19-t">Ucluelet, BC</h4><p class="hpop__date" id="adv-19-d">2025</p></div><button type="button" class="hpop__close" popovertarget="adv-19" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-19.webp" alt="A rocky coastal inlet seen between tall trees" width="1350" height="1800" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-20" class="hpop hpop--single" role="dialog" aria-labelledby="adv-20-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-20-t">Kootenays, BC</h4><p class="hpop__date" id="adv-20-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-20" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-20.webp" alt="People on a pebble beach by old pilings, mountains across the lake" width="1350" height="1800" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-21" class="hpop hpop--single" role="dialog" aria-labelledby="adv-21-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-21-t">Tokyo, Japan</h4><p class="hpop__date" id="adv-21-d">2025</p></div><button type="button" class="hpop__close" popovertarget="adv-21" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-21.webp" alt="Neon signs and crowds at a busy Akihabara crossing at night" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-22" class="hpop hpop--single" role="dialog" aria-labelledby="adv-22-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-22-t">Seoul, South Korea</h4><p class="hpop__date" id="adv-22-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-22" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-22.webp" alt="Gwanghwamun gate in front of modern office towers" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-23" class="hpop hpop--single" role="dialog" aria-labelledby="adv-23-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-23-t">Shizuoka, Japan</h4><p class="hpop__date" id="adv-23-d">2025</p></div><button type="button" class="hpop__close" popovertarget="adv-23" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-23.webp" alt="Snow-capped Mount Fuji seen past power lines from a train" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-24" class="hpop hpop--single" role="dialog" aria-labelledby="adv-24-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-24-t">Gyeongju, South Korea</h4><p class="hpop__date" id="adv-24-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-24" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-24.webp" alt="Woljeonggyo, a covered wooden bridge, reflected in a river" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-25" class="hpop hpop--single" role="dialog" aria-labelledby="adv-25-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-25-t">Osaka, Japan</h4><p class="hpop__date" id="adv-25-d">2025</p></div><button type="button" class="hpop__close" popovertarget="adv-25" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-25.webp" alt="Dotonbori canal at night, lit by signs and reflected in the water" width="1350" height="1800" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-26" class="hpop hpop--single" role="dialog" aria-labelledby="adv-26-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-26-t">Kyoto, Japan</h4><p class="hpop__date" id="adv-26-d">2025</p></div><button type="button" class="hpop__close" popovertarget="adv-26" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-26.webp" alt="Pine trees in front of a traditional building with a tiled roof" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-27" class="hpop hpop--single" role="dialog" aria-labelledby="adv-27-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-27-t">Busan, South Korea</h4><p class="hpop__date" id="adv-27-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-27" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-27.webp" alt="A beach at dusk with a lit-up hillside town behind" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-28" class="hpop hpop--single" role="dialog" aria-labelledby="adv-28-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-28-t">Aichi, Japan</h4><p class="hpop__date" id="adv-28-d">2025</p></div><button type="button" class="hpop__close" popovertarget="adv-28" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-28.webp" alt="A red Honda NSX on display in a car museum" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-29" class="hpop hpop--single" role="dialog" aria-labelledby="adv-29-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-29-t">Seoul, South Korea</h4><p class="hpop__date" id="adv-29-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-29" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-29.webp" alt="A palace courtyard framed by dark wooden pillars at sunset" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-30" class="hpop hpop--single" role="dialog" aria-labelledby="adv-30-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-30-t">Hiroshima, Japan</h4><p class="hpop__date" id="adv-30-d">2025</p></div><button type="button" class="hpop__close" popovertarget="adv-30" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-30.webp" alt="Green hills and the sea seen from a rocky summit" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-31" class="hpop hpop--single" role="dialog" aria-labelledby="adv-31-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-31-t">Seoul, South Korea</h4><p class="hpop__date" id="adv-31-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-31" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-31.webp" alt="Looking down on narrow streets between tall buildings at night" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-32" class="hpop hpop--single" role="dialog" aria-labelledby="adv-32-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-32-t">Busan, South Korea</h4><p class="hpop__date" id="adv-32-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-32" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-32.webp" alt="A city glowing at night below a deep blue sky" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-33" class="hpop hpop--single" role="dialog" aria-labelledby="adv-33-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-33-t">Seoul, South Korea</h4><p class="hpop__date" id="adv-33-d">2026</p></div><button type="button" class="hpop__close" popovertarget="adv-33" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-33.webp" alt="The wide stone courtyard of Gyeongbokgung Palace at dusk" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-34" class="hpop hpop--single" role="dialog" aria-labelledby="adv-34-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-34-t">Kauai, Hawaii</h4><p class="hpop__date" id="adv-34-d">2024</p></div><button type="button" class="hpop__close" popovertarget="adv-34" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-34.webp" alt="Aerial view of a green valley of farm fields below cloud-topped mountains" width="1800" height="1350" loading="lazy" decoding="async"></span></div>
+                        </div>
+                        <div popover id="adv-35" class="hpop hpop--single" role="dialog" aria-labelledby="adv-35-t">
+                          <div class="hpop__bar"><div class="hpop__place"><h4 id="adv-35-t">Philippines</h4><p class="hpop__date" id="adv-35-d">2025</p></div><button type="button" class="hpop__close" popovertarget="adv-35" popovertargetaction="hide">Close</button></div>
+                          <div class="hpop__gallery"><span class="hpop__main"><img src="assets/img/adventure-35.webp" alt="A plane wing above the clouds at sunset" width="1350" height="1800" loading="lazy" decoding="async"></span></div>
+                        </div>
                       </div>
                   </div>
       </div>
@@ -451,6 +615,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=4" defer></script>
+  <script src="js/main.js?v=6" defer></script>
 </body>
 </html>

@@ -124,16 +124,26 @@
     const pop = e.target.closest(".hpop");
     if (pop && (e.target === pop || e.target.classList.contains("hpop__gallery") || e.target.classList.contains("hpop__bar"))) pop.hidePopover();
   });
+  // start fetching a spread's photos as soon as its tile is hovered or focused
+  const warm = (e) => {
+    const t = e.target instanceof Element && e.target.closest(".htile, .adv__item");
+    const pop = t && document.getElementById(t.getAttribute("popovertarget"));
+    if (pop) pop.querySelectorAll("img[loading=lazy]").forEach((img) => { img.loading = "eager"; });
+  };
+  document.addEventListener("pointerover", warm);
+  document.addEventListener("focusin", warm);
   document.addEventListener("toggle", (e) => {
     const pop = e.target;
     if (!(pop instanceof HTMLElement) || !pop.classList.contains("hpop")) return;
     if (e.newState !== "open") { pop.classList.remove("is-spread"); return; }
     const ox = origin ? origin.left + origin.width / 2 : innerWidth / 2;
     const oy = origin ? origin.top + origin.height / 2 : innerHeight / 2;
-    pop.querySelectorAll(".hpop__gallery > *").forEach((el) => {
+    // cover first, then the side photos in reading order, so the stagger fans out from the middle
+    pop.querySelectorAll(".hpop__main, .hpop__thumb").forEach((el, i) => {
       const r = el.getBoundingClientRect();
       el.style.setProperty("--dx", `${ox - (r.left + r.width / 2)}px`);
       el.style.setProperty("--dy", `${oy - (r.top + r.height / 2)}px`);
+      el.style.setProperty("--i", i);
     });
     pop.classList.add("is-spread");
   }, true);
@@ -141,7 +151,9 @@
 
 // Adventures strip: drifts slowly, speeds up while the page scrolls and follows the
 // scroll direction (scroll up and it runs the other way). Slows right down under the
-// pointer so a photo is easy to click. Reduced motion: no drift, the strip scrolls by hand.
+// pointer so a photo is easy to click. Click and drag to move it by hand; let go and it
+// carries on with momentum, like a flicked page. Reduced motion: no drift and no momentum,
+// the strip scrolls by hand (drag moves it too).
 (() => {
   const reduce = matchMedia("(prefers-reduced-motion: reduce)");
   const strips = new Set();
@@ -160,7 +172,7 @@
     const viewport = strip.querySelector(".adv__viewport");
     const track = strip.querySelector(".adv__track");
     const set = track.querySelector(".adv__set");
-    const st = { strip, viewport, track, set, x: 0, period: 0, slow: 1, visible: true,
+    const st = { strip, viewport, track, set, x: 0, period: 0, slow: 1, visible: true, vel: 0, drag: null,
       base: parseFloat(strip.dataset.base || "24"), sign: parseFloat(strip.dataset.dir || "1") };
 
     const fill = () => {
@@ -184,6 +196,52 @@
     viewport.addEventListener("focusin", hold(true));
     viewport.addEventListener("focusout", hold(false));
     reduce.addEventListener("change", () => { track.style.transform = ""; fill(); });
+
+    // drag: a press only becomes a drag after it moves a few pixels, so a plain click still opens the photo
+    viewport.addEventListener("dragstart", (e) => e.preventDefault());
+    viewport.addEventListener("pointerdown", (e) => {
+      if (e.button !== 0) return;
+      st.drag = { id: e.pointerId, x0: e.clientX, y0: e.clientY, last: e.clientX, on: false, samples: [] };
+    });
+    viewport.addEventListener("pointermove", (e) => {
+      const d = st.drag;
+      if (!d || e.pointerId !== d.id) return;
+      if (!d.on) {
+        const ax = Math.abs(e.clientX - d.x0), ay = Math.abs(e.clientY - d.y0);
+        if (ay > ax && ay > 6) { st.drag = null; return; } // a vertical swipe is a page scroll
+        if (ax < 6) return;
+        d.on = true;
+        st.vel = 0;
+        viewport.setPointerCapture(e.pointerId);
+        strip.classList.add("is-dragging");
+      }
+      const dx = e.clientX - d.last;
+      d.last = e.clientX;
+      if (reduce.matches) viewport.scrollLeft -= dx;
+      else st.x += dx;
+      d.samples.push([e.timeStamp, e.clientX]);
+      while (d.samples.length > 2 && e.timeStamp - d.samples[0][0] > 100) d.samples.shift();
+    });
+    const end = (e) => {
+      const d = st.drag;
+      if (!d || e.pointerId !== d.id) return;
+      st.drag = null;
+      if (!d.on) return;
+      strip.classList.remove("is-dragging");
+      st.justDragged = true;
+      setTimeout(() => { st.justDragged = false; }, 0);
+      // release speed from the last ~100 ms of movement; a pause before letting go means no fling
+      const [t0, x0] = d.samples[0] || [e.timeStamp, e.clientX];
+      const span = e.timeStamp - t0;
+      const v = span > 0 && e.timeStamp - (d.samples.at(-1)?.[0] ?? 0) < 80 ? (e.clientX - x0) / span * 1000 : 0;
+      st.vel = reduce.matches ? 0 : Math.max(-6000, Math.min(6000, v));
+    };
+    viewport.addEventListener("pointerup", end);
+    viewport.addEventListener("pointercancel", end);
+    // the click that ends a drag must not open a photo
+    viewport.addEventListener("click", (e) => {
+      if (st.justDragged) { e.preventDefault(); e.stopPropagation(); }
+    }, true);
     fill();
     strips.add(st);
   }
@@ -197,8 +255,15 @@
     if (!reduce.matches) {
       strips.forEach((st) => {
         if (!st.visible || !st.period || !st.strip.isConnected || !st.strip.offsetParent) return;
-        st.slow += ((st.held ? 0.15 : 1) - st.slow) * Math.min(dt * 6, 1);
+        // the drift stops while the strip is held by a drag and eases back in as a fling dies down
+        const coast = Math.min(Math.abs(st.vel) / 400, 1);
+        st.slow += ((st.drag?.on ? 0 : st.held ? 0.15 : 1) * (1 - coast) - st.slow) * Math.min(dt * 6, 1);
         st.x -= dir * st.sign * (st.base + boost) * st.slow * dt;
+        if (st.vel) {
+          st.x += st.vel * dt;
+          st.vel *= Math.pow(0.08, dt); // friction: a fast flick glides for a second or so
+          if (Math.abs(st.vel) < 5) st.vel = 0;
+        }
         st.x = ((st.x % st.period) - st.period) % st.period;
         st.track.style.transform = `translate3d(${st.x}px, 0, 0)`;
       });
