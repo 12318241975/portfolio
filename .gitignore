@@ -12,3 +12,4 @@ CLAUDE_CODE_BRIEF.md
 # Playwright CLI output (may contain credentials)
 .playwright-cli/
 .playwright/
+.impeccable/live/

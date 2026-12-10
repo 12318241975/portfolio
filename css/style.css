@@ -587,6 +587,8 @@ a {
 .fig figcaption b { font-family: var(--font-display); font-weight: 700; margin-right: 0.35em; }
 .fig figcaption .src { color: var(--steel); }
 .figs { display: grid; gap: var(--s3); grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+/* Short project pages: photo grid in three even columns */
+.figs--gallery { grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
 
 /* stat comparison bars */
 .bars { display: grid; gap: var(--s2); font-family: var(--font-display); container-type: inline-size; }
